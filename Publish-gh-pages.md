@@ -1,0 +1,8 @@
+To publish/update gh-pages files:
+
+```
+$ git checkout gh-pages // go to the gh-pages branch
+$ git checkout master -- src/ examples/ inspector/ // add/update some files with changes from master branch
+$ git commit -m "Update shumway files from master"
+$ git push origin gh-pages // push the gh-pages branch changes to GitHub Pages
+```
