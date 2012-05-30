@@ -6,3 +6,5 @@ $ git checkout master -- src/ examples/ inspector/ // add/update some files with
 $ git commit -m "Update shumway files from master"
 $ git push origin gh-pages // push the gh-pages branch changes to GitHub Pages
 ```
+
+(per http://oli.jp/2011/github-pages-workflow/ and https://gist.github.com/2831211)
