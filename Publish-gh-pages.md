@@ -1,4 +1,4 @@
-To publish/update gh-pages files:
+To publish/update gh-pages files (it's recommended to have a separate clone for that):
 
 ```
 $ git checkout gh-pages // go to the gh-pages branch
