@@ -15,4 +15,4 @@ The shumway.xpi shall be created.
 
 # Installing the XPI
 
-Open (or drag'n'drop) and install the shumway.xpi file in the Firefox.
+Open (or drag'n'drop) and install the shumway.xpi file in the Firefox Desktop or Firefox for Android.
