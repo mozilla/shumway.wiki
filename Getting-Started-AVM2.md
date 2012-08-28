@@ -1,6 +1,6 @@
-# Getting Started - AVM2
+# Getting Started with AVM2
 
-## Requirements
+## Installing
 
 * [Shumway](https://github.com/mozilla/shumway.git): Download the latest version of Shumway:
 
@@ -62,3 +62,5 @@
   curl ftp://ftp.mozilla.org/pub/js/tamarin/builds/asc/latest/asc.jar > ~/Shumway/utils/asc.jar
   export ASC=~/Shumway/utils/asc.jar
   ````
+## Running AVM2
+
