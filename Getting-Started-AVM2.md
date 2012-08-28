@@ -1,4 +1,4 @@
-# Getting Started
+# Getting Started - AVM2
 
 ## Requirements
 
@@ -27,7 +27,7 @@
 
   We only use Node.js for the testing harness and miscellaneous utilities.
 
-* [Tamarin Shell](https://developer.mozilla.org/En/Tamarin/Tamarin_Build_Documentation): Check out the latest version of Tamarin and follow the build instructions. It's best to build a "debugger" build (not the same thing as "debug") since it will give you more descriptive error messages. Once you're done, export the following environment variables:
+* [Tamarin Shell](https://developer.mozilla.org/En/Tamarin/Tamarin_Build_Documentation): Check out the latest version of Tamarin and follow the build instructions. It's best to build a "debugger" build (not the same thing as "debug") since it will give you more descriptive error messages.
 
   ````
   hg clone http://hg.mozilla.org/tamarin-redux
@@ -36,6 +36,11 @@
   cd release-debugger
   python ../configure.py --enable-debugger
   make
+  ````
+
+  Once you're done, export the following environment variables:
+
+  ````
   export AVM=~/tamarin-redux/release-debugger/shell/avmshell
   export BUILTINABC=~/tamarin-redux/generated/builtin.abc
   ````
@@ -48,12 +53,12 @@
 
   Mountain Lion moved the default location of the SDKs to `/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs`. You'll need to patch the `../configure.py` script to reflect this for SDK version `108`.
 
-  We do all our testing against Tamarin, since that's the de facto specification for ActionScript 3. The `--enable-debugger` flag builds Tamarin with verbose error messages but should not affect performance.
+  We do all our testing against Tamarin since that's the de facto specification for ActionScript 3. The `--enable-debugger` flag builds Tamarin with verbose error messages but should not affect performance.
 
 * ActionScript Compiler: Download the ActionScript compiler:
 
   ````
   cd ~
-  curl ftp://ftp.mozilla.org/pub/js/tamarin/builds/asc/latest/asc.jar > Shumway/utils/asc.jar
+  curl ftp://ftp.mozilla.org/pub/js/tamarin/builds/asc/latest/asc.jar > ~/Shumway/utils/asc.jar
   export ASC=~/Shumway/utils/asc.jar
   ````
