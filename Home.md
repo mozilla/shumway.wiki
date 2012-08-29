@@ -23,7 +23,7 @@ git submodule update
 ### AVM1: Action Script 1 & 2 VM (AVM1)
 ### AVM2: Action Script 3 VM (AVM2)
 
-[[Getting Started AVM2]]
+[[Getting Started with AVM2]]
 
 ### Flash Core: SWF file parser & renderer
 
