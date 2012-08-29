@@ -62,5 +62,44 @@
   curl ftp://ftp.mozilla.org/pub/js/tamarin/builds/asc/latest/asc.jar > ~/Shumway/utils/asc.jar
   export ASC=~/Shumway/utils/asc.jar
   ````
+
 ## Running AVM2
 
+Normally AVM2 runs as part of the Flash player,but you can also run it from the command line directly using the `avm.js` script in the `~/Shumway/src/avm2/bin` directory.
+
+### Hello World
+
+First you will need to compile `test/hello-world.as` using ASC. You can use ASC directly or the provided `./shu.py asc` script:
+````
+./shu.py asc -builtin ../tests/hello-world.as
+````
+This should generate a file named `hello-world.abc` in the same directory as the source file. You can now execute it using Shumway AVM2:
+````
+js avm.js -x ../tests/hello-world.abc
+````
+
+### Running Regression Tests
+
+Most of the regression tests we use are borrowed from the Tamarin project. You'll first need to [compile](https://developer.mozilla.org/en-US/docs/Tamarin/Tamarin_Acceptance_Testing/Running_Tamarin_acceptance_tests) the Tamarin tests before running them. (Use the `--rebuildtests` flag to build the tests without running them.)Once you're done, copy the `acceptance` tests to the `avm2/test/tamarin` directory:
+
+````
+cp -R ~/tamarin-redux/test/acceptance ~/Shumway/src/avm2/test/tamarin
+````
+
+To run the regression tests use the `numbers.js` script:
+
+````
+node numbers.js -i tamarin.i.passed -c i -j 8
+````
+
+This will run all the tests that are known to pass (`tamarin.i.passed`) under the [i]nterpreter configuration using `8` threads.
+
+The `-i` and `-e` commands lets you include or exclude sets of tests to run. You can specify a single file, all files in a given directory or a list of files from a text file. The `-c` command lets you control the test configurations you want to run: [i]nterpreter, [c]ompiler, [o]ptimizer, [v]erifier.
+
+To find bugs to fix, run all the tests that don't pass using:
+
+````
+node numbers.js -i ../tests/tamarin/ -e tamarin.i.passed -c i -j 8
+````
+
+If you get a test to pass, append it to the `tamarin.i.passed` list.
