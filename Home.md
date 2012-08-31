@@ -17,6 +17,7 @@ cd Shumway
 git submodule init
 git submodule update
 ````
+It is recommended that you will install the typical development/build environment (one for [simple Firefox build](https://developer.mozilla.org/en-US/docs/Simple_Firefox_build) will work), as well as git, node and java.
 
 ## Modules
 
