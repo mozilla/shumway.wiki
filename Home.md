@@ -17,8 +17,18 @@ cd Shumway
 git submodule init
 git submodule update
 ````
-It is recommended that you will install the typical development/build environment (one for [simple Firefox build](https://developer.mozilla.org/en-US/docs/Simple_Firefox_build) will work), as well as git, node and java.
 
+## Development Environment
+
+If you are planning to contribute, please install:
+
+* The typical development/build environment for Firefox (https://developer.mozilla.org/en-US/docs/Simple_Firefox_build);
+* node.js version 0.8+ (http://nodejs.org/download/);
+* Java version 1.6+;
+* and, of course, git.
+
+The additional utils (such as Tamarin AVM Shell, SpiderMonkey JS shell, etc.), can be installed by running the `make install-utils` from the shumway directory.
+ 
 ## Modules
 
 ### AVM1: Action Script 1 & 2 VM (AVM1)
