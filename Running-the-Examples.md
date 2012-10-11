@@ -48,5 +48,8 @@ The inspector accepts `rfile` query string parameter to provide SWF file relativ
 
 ## Running Video Player
 
-TBD
+The pilot for video playback:
+* `http://localhost:8000/examples/inspector/inspector.html?rfile=/examples/melon/melon.swf`
+
+
 
