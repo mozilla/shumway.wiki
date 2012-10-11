@@ -35,7 +35,7 @@ make install-utils
 
 ## Demos
 
-For impatient, see [[Running the examples]].
+For impatient, see [[Running the examples]]. Please notice that you have to finish setting up the environment before you run the examples.
 
 ## Firefox Extension
 
