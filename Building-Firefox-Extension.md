@@ -2,7 +2,7 @@
 
 (If you have typical build environment for the Firefox set, you are fine.)
 
-For Windows developers, see https://github.com/mozilla/pdf.js/wiki/Setting-up-pdf.js-Development-Environment-for-Windows
+NOTE: Use the master branch to build the extension: `git checkout master`.
 
 # Building the XPI
 
