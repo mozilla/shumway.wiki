@@ -2,7 +2,7 @@
 
 # Running AS2 Examples
 
-NOTE: use the master branch to run AS2 examples `git checkout master`
+NOTE: use the avm1 branch to run AS2 examples `git checkout avm1`
 
 Start a web server:
 ```
@@ -25,7 +25,7 @@ See [[Building Firefox Extension]].
 
 # Running AS3 Examples
 
-NOTE: use the develop branch to run AS3 examples `git checkout develop`
+NOTE: use the master branch to run AS3 examples `git checkout master`
 
 If running the first time, setup the playerglobal swf library:
 
