@@ -10,7 +10,7 @@ NOTE: Use the master branch to build the extension: `git checkout master`.
 $ make build-extension
 ```
 
-The `extension/firefox/shumway.xpi` shall be created.
+The `extension/firefox/build/shumway.xpi` shall be created.
 
 # Installing the XPI
 
