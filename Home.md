@@ -37,7 +37,7 @@ If you are planning to contribute or try the examples, please install:
 * Java version 1.6+;
 * and, of course, git.
 
-The additional utils (such as Tamarin AVM Shell, SpiderMonkey JS shell, etc.) are required for AVM2 engine execution and testing and can be installed by running:
+The additional utils (such as Tamarin AVM Shell, SpiderMonkey JS shell, etc.) are required for AVM2 engine execution, testing, and building the extension, and can be installed by running:
 
 ```
 make install-utils
