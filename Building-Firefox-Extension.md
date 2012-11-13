@@ -2,7 +2,11 @@
 
 (If you have typical build environment for the Firefox set, you are fine.)
 
-NOTE: Use the master branch to build the extension: `git checkout master`.
+If running the first time, setup the playerglobal swf library:
+
+```
+$ make build-playerglobal
+```
 
 # Building the XPI
 
