@@ -22,10 +22,7 @@ The source code for Shumway and its submodules can be cloned the following way:
 
 ```
 cd ~
-git clone https://github.com/mozilla/shumway.git Shumway
-cd Shumway
-git submodule init
-git submodule update
+git clone --recursive https://github.com/mozilla/shumway.git Shumway
 ```
 
 ## Development Environment
