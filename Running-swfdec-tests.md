@@ -6,7 +6,7 @@ The swfdec tests can be cloned by running the `make -C utils/ install-swfdec` co
 
 ## Running the tests
 
-The tests that are known to pass are listed in the "test/swfdec_test_manifest.json" file and can be run using `make reftest-swfdec` command.
+The tests that are known to pass are listed in the "test/swfdec_test_manifest.json" file and can be run using `make reftest-swfdec` command. (If you running test first time, create/edit the "test/resources/browser_manifest/browser_manifest.json" file)
 
 
 
