@@ -9,3 +9,5 @@ The tests that are known to pass are listed in the "test/test_manifest.json" fil
 ```
 make reftest-swfdec
 ```
+
+See also [[Running swfdec tests]]
