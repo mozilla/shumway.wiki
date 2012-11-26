@@ -36,7 +36,7 @@ The frame image comparison tests shall have the following format:
     },
 ```
 
-where "frames" is a list of the frame indices where snapshots will be taken, "swf" - is a path to the SWF file.
+where "frames" is a list of the frame indices where snapshots will be taken, "swf" - is a path to a SWF file.
 
 The scriptable tests shall have the following format:
 
@@ -50,6 +50,6 @@ The scriptable tests shall have the following format:
     },
 ```
 
-where "stas" is a path to the script file, "filenames" is SWF test files paths.
+where "stas" is a path to a script file (see [[example|https://github.com/mozilla/shumway/blob/master/test/swfs/trace.stas]]), "filenames" is SWF test files paths.
 
 See also [[Running swfdec tests]]
