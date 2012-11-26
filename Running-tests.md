@@ -2,7 +2,7 @@
 
 First step is configuring the supported browsers. Create the "test/resources/browser_manifest/browser_manifest.json" file. The samples of the file can be found in the "test/resources/browser_manifest" folder.
 
-## Running amv1/avm2 tests
+## Running AVM1/AVM2 tests
 
 The following command runs tests for the AVM1 and AVM2:
 
