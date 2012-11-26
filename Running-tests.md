@@ -18,4 +18,9 @@ The tests that are known to pass are listed in the "test/test_manifest.json" fil
 make reftest
 ```
 
+## Make new reference images
+
+To create new references images run the `make makeref` command.
+
+
 See also [[Running swfdec tests]]
