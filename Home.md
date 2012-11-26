@@ -44,6 +44,10 @@ make install-utils
 
 For impatient, see [[Running the examples]]. Please notice that you have to finish setting up the environment before you run the examples.
 
+## Tests
+
+See [[Running tests]] for more information.
+
 ## Firefox Extension
 
 Firefox 18+ supports API for JavaScript extensions to create native plugins previews for specific mime type ([[Bug 776208|https://bugzilla.mozilla.org/show_bug.cgi?id=776208]]). To create the extension, see [[Building Firefox Extension]].
