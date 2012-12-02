@@ -1,6 +1,6 @@
 ## Configuring the browsers
 
-First step is configuring the supported browsers. Create the "test/resources/browser_manifest/browser_manifest.json" file. The samples of the file can be found in the "test/resources/browser_manifest" folder.
+First step is configuring the supported browsers. Create the "test/resources/browser_manifests/browser_manifest.json" file. The samples of the file can be found in the "test/resources/browser_manifests" folder.
 
 ## Running the reference tests
 
