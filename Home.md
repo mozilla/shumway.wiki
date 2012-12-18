@@ -70,6 +70,6 @@ TBD
 
 TBD
 
-### Contributing
+## Contributing
 
 [[Implementing Flash APIs]]
