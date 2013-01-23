@@ -6,7 +6,7 @@
 
   ````
   cd ~
-  git clone https://github.com/mozilla/shumway.git Shumway
+  git clone --recursive https://github.com/mozilla/shumway.git Shumway
   ````
 
 * [SpiderMonkey Shell](https://developer.mozilla.org/en-US/docs/SpiderMonkey/Build_Documentation): Check out the latest version of SpiderMonkey and follow the build instructions. Make sure the compiled `js` shell command is on your path:
