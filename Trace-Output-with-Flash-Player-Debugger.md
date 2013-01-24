@@ -1,6 +1,8 @@
 ## Introduction
 
-This page describes how to install and configure a debugger version of Flash Player (FP) to write runtime trace data to a text file. In addition to writing text produced by the function 'trace()', there is a rich set of internal traces that can also be captured in the trace log.
+This page describes how to install and configure a stand-alone version of Flash Player (FP) Debugger to write runtime trace data to a text file. In addition to writing text produced by the function 'trace()', there is a rich set of internal traces that can also be captured in the trace log.
+
+### Contents
 
 - Getting stand-alone Flash Player Debugger
 - Configuring mm.cfg for trace output
@@ -53,3 +55,4 @@ However, there are undocumented features of 'mm.cfg' that turn on logging for a 
 
 > http://jpauclair.net/2010/02/10/mmcfg-treasure/
 
+Enjoy!
