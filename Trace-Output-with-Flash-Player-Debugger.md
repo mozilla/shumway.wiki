@@ -24,7 +24,7 @@ Steps:
 
 ### Locating mm.cfg
 
-Next, you need to create a file named 'mm.cfg' in the appropriate directory. Instructions for locating the directory for this file on various platforms is described here:
+Next, you need to create a file named 'mm.cfg' in the appropriate directory. Instructions for locating the directory for this file on various platforms are described here:
 
 > http://help.adobe.com/en_US/flex/using/WS2db454920e96a9e51e63e3d11c0bf69084-7fc9.html
 
@@ -32,10 +32,10 @@ Next, you need to create a file named 'mm.cfg' in the appropriate directory. Ins
 
 The following basic settings will log all 'trace()' output, as well as warnings and AVM function calls:
 
-> ErrorReportingEnable=1
-> TraceOutputFileEnable=1
-> MaxWarnings=50
-> AS3Trace=1
+    ErrorReportingEnable=1
+    TraceOutputFileEnable=1
+    MaxWarnings=50
+    AS3Trace=1
 
 ## Locating the output file 'flashlogs.txt'.
 
