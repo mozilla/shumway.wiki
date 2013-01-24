@@ -13,7 +13,7 @@ This page describes how to install and configure a stand-alone version of Flash 
 
 NOTE: it is possible to log traces with a Debugger version of the Player plugin. To do that, the main difference from these instructions is that a debugger version of the plugin is installed rather than the stand-alone Player. I haven't tried this, so don't know if there are other complications.
 
-#### Steps:
+### Steps
 
 1. Go to: http://www.adobe.com/support/flashplayer/downloads.html
 2. Scroll down the page to find the latest "Flash Player...Projector content debugger" for the platform you are working on. E.g. I use  "Download the Macintosh Flash Player 11.5 Projector content debugger (ZIP, 15.24MB)"
