@@ -11,7 +11,7 @@ This page describes how to install and configure a stand-alone version of Flash 
 
 ## Getting a stand-alone Flash Player Debugger
 
-NOTE: it is possible to log traces with a Debugger version of the Player plugin. To do that, the main difference from these instructions is that a debugger version of the plugin is installed rather than the stand-alone Player. I haven't tried this, so don't know if there are other complications.
+**NOTE**: it is possible to log traces with a Debugger version of the Player plugin. To do that, the main difference from these instructions is that a debugger version of the plugin is installed rather than the stand-alone Player. I haven't tried this, so don't know if there are other complications.
 
 ### Steps
 
@@ -37,13 +37,13 @@ The following basic settings will log all 'trace()' output, as well as warnings 
     MaxWarnings=50
     AS3Trace=1
 
-## Locating the output file 'flashlogs.txt'.
+## Locating the output file 'flashlogs.txt'
 
 This page describes where to find the generated log file on various platforms:
 
 > http://help.adobe.com/en_US/flex/using/WSda78ed3a750d6b8f-4867184d1239f9d0558-8000.html
 
-NOTE: At this point you should be able to fire up the stand-along FP, load a SWF and read the log file. Give it a try!
+**NOTE**: At this point you should be able to fire up the stand-alone FP, load a SWF and read the log file. Give it a try!
 
 ## Fine tuning the configuration
 
