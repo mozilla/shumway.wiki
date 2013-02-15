@@ -29,7 +29,9 @@ git clone --recursive https://github.com/mozilla/shumway.git Shumway
 
 If you are planning to contribute or try the examples, please install:
 
-* The typical development/build environment for Firefox (see https://developer.mozilla.org/en-US/docs/Simple_Firefox_build; for Windows, the mozilla-build [[can be modified|https://github.com/mozilla/pdf.js/wiki/Setting-up-pdf.js-Development-Environment-for-Windows]] to add git, for Ubuntu 64bit you may need `apt-get install libc6-dev-i386`);
+* The typical development/build environment for Firefox (see https://developer.mozilla.org/en-US/docs/Simple_Firefox_build):
+  - for Windows, the mozilla-build [[can be modified|https://github.com/mozilla/pdf.js/wiki/Setting-up-pdf.js-Development-Environment-for-Windows]] to add git;
+  - for Ubuntu 64bit you may need `install libc6-dev-i386 g++-multilib`;
 * node.js version 0.8+ (http://nodejs.org/download/);
 * Java version 1.6+;
 * and, of course, git.
