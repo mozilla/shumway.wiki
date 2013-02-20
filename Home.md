@@ -74,4 +74,5 @@ TBD
 
 ## Contributing
 
-[[Implementing Flash APIs]]
+* [[Implementing Flash APIs]]
+* [[Style Guide]]
