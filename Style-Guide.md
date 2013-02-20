@@ -3,7 +3,7 @@
 _Note: This wasn't always followed, but any new code should do this._
 
 ## General
-* Indentation - 2 spaces
+* Indentation - 2 spaces (no tabs)
 * Line Length - 80 characters
 
 ## Naming
