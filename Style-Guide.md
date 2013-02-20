@@ -21,6 +21,9 @@ if (someVar) {
   return null;
 }
 ```
+## Semicolon
+
+Semicolons must be always added as statement terminators.
 
 ## White Space
 * Space after control statements (if, else, while, for, ...)
