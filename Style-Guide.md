@@ -47,7 +47,7 @@ if (someVar === conditionA) {
 ```
 
 ## Classes
-The standard way of creating classes in pdf.js is the following. Please note that by class we mean an object that is class-like. Also, note the naming of all anonymous functions.
+The standard way of creating classes in shumway is the following. Please note that by class we mean an object that is class-like. Also, note the naming of all anonymous functions.
 
 ```javascript
 var ClassName = (function ClassNameClosure() {
