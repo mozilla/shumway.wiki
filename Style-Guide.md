@@ -3,9 +3,11 @@
 _Note: This wasn't always followed, but any new code should do this._
 
 ## General
-* Indentation - 2 spaces (no tabs)
+* Indentation - 2 spaces
 * Line Length - 80 characters
 * Tab characters - not used to format code
+* Encoding - UTF-8 with LF as line terminator (Windows system must be configured to not use CR/LF)
+
 
 ## Naming
 * variables and functions - lowerCamelCase
