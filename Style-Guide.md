@@ -64,3 +64,14 @@ var ClassName = (function () {
   return constructor;
 })();
 ```
+
+## Error Handling / Assertions
+* Use the available error handling functions:
+```javascript
+unexpected("..");
+notImplemented("..");
+```
+* Guard assertions using:
+```javascript
+release || assert(condition, "...");
+```
