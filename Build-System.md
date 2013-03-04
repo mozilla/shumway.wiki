@@ -31,3 +31,26 @@ if (false) {
 ```
 
 and finally, the closure compiler removes the entire ```if``` expression. 
+
+## Warning
+
+The build script also replaces all identifiers that it thinks are constant ```XYZ...``` or ```XYZ_abc...```  with their initializer.
+
+```
+var OP_x = 1, OP_y = 2;
+switch (op) {
+  case OP_x: ... break;
+  case OP_y: ... break;
+}
+```
+
+becomes
+
+var OP_x = 1, OP_y = 2;
+switch (op) {
+  case 1: ... break;
+  case 2: ... break;
+}
+```
+
+This is VERY unsound, no clever scoping is used so be VERY careful.
