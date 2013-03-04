@@ -43,9 +43,8 @@ switch (op) {
   case OP_y: ... break;
 }
 ```
-
 becomes
-
+```
 var OP_x = 1, OP_y = 2;
 switch (op) {
   case 1: ... break;
