@@ -28,6 +28,18 @@ if (someVar) {
 
 Semicolons must be always added as statement terminators.
 
+## Trailing Comma in Array and Object Literals
+
+Use a trailing comma in an Array initializer ([one, two, three, ]) or object initializer ({one: 1, two: 2, three: 3, }) when the initializer represents a literal list of items that may grow or shrink overtime.
+
+The motivation for this guideline is two fold:
+
+* It avoids syntax errors due to copying the last item to extending the list.
+* It signals to the user that this list is safe to extend.
+
+A note to the concerned: [1, 2].length === [1, 2,].length
+
+
 ## White Space
 * Space after control statements (if, else, while, for, ...)
 
