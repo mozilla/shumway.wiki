@@ -1,10 +1,11 @@
 _(On this page we keep track of test results and comment on classes of failures)_
 
-# Latest score
+# Test score
 
 | Date             | ecma3       | as3         |
 | :--------------- | :---------- | :---------- |
 |  **2013-03-06**  |  709/42772  |   1212/7097 |
+|  **2013-02-28**  |  2036/41424 |   1242/7026 |
 
 **NOTE:** data represents failures/passes
 
@@ -12,14 +13,16 @@ _(On this page we keep track of test results and comment on classes of failures)
 
 ### ecma3
 
-* Prototype confusion. Boolean.prototype === Object.prototype
-* Unsealed objects.
-* Unicode support.
-* Differing error messages.
+* Prototype confusion. e.g. Boolean.prototype vs Object.prototype
+* Unsealed objects
+* Unicode support
+* Differing error messages
 
 ### as3
 
 * Namespace URI mangling: expected: www.ecma-international.org got: www$ecma$international$org
+* Interfaces after the first one in the implements list of are class are ignored
+* Differing error messages
 
 # Detailed test results
 
