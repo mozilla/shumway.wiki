@@ -5,7 +5,7 @@ _(On this page we keep track of test results and comment on classes of failures)
 | Date             | suite       | flags | pass      | fail      | uxpass    | xfail      |
 | :--------------- | :---------- | :---- | --------: | --------: | --------: | ---------: |
 |  **2013-03-27**  | **ecma3**   | -i    | 36842     |  0        | 465       | 731        |
-|  unboxing        |             | -c4   | 36706     |  138      | 469       | 727        |
+|  Avoid boxing    |             | -c4   | 36816     |  27       | 465       | 731        |
 |                  | **as3**     | -i    | 7967      |  0        | 46        | 873        |
 |                  |             | -c4   | 7865      |  91       | 48        | 868        |
 |  **2013-03-27**  | **ecma3**   | -i    | 36842     |  0        | 465       | 731        |
