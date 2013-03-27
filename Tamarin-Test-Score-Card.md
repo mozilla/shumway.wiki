@@ -7,7 +7,7 @@ _(On this page we keep track of test results and comment on classes of failures)
 |  **2013-03-27**  | **ecma3**   | -i    | 36842     |  0        | 465       | 731        |
 |                  |             | -c4   | 36706     |  138      | 469       | 727        |
 |                  | **as3**     | -i    | 7967      |  0        | 46        | 873        |
-|                  |             | -c4   |           |           |           |            |
+|                  |             | -c4   | 7847      |  109      | 41        | 875        |
 |  **2013-03-06**  | **ecma3**   | -i    | 42772     |  709      | 0         | 0          |
 |                  | **as3**     | -i    | 7097      |  1212     | 0         | 0          |
 |  **2013-02-28**  | **ecma3**   | -i    | 41424     |  2036     | 0         | 0          |
@@ -16,6 +16,8 @@ _(On this page we keep track of test results and comment on classes of failures)
 **NOTE:** uxpass = unexpected passes; xfail = expected fails
 
 **NOTE:** The test harness was cleaned up as of 3/27 so the smaller number of ecma3 tests reflects that some tests are now excluded.
+
+**NOTE:** -c4 implies -verify
 
 # Causes of failures
 
