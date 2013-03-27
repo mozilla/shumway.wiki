@@ -11,8 +11,9 @@ _(On this page we keep track of test results and comment on classes of failures)
 |  **2013-02-28**  | **ecma3**   | 41424     |  2036     | 0         | 0          |
 |                  | **as3**     | 7026      |  1242     | 0         | 0          |
 
-**NOTE:** uxpass = uxpass; xfail = expected fails
-**NOTE:** The test harness was cleaned up as of 3/27 so the smaller number of ecma3 tests reflects those that were excluded.
+**NOTE:** uxpass = unexpected passes; xfail = expected fails
+
+**NOTE:** The test harness was cleaned up as of 3/27 so the smaller number of ecma3 tests reflects that some tests are now excluded.
 
 # Causes of failures
 
