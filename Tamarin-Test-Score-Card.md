@@ -2,12 +2,17 @@ _(On this page we keep track of test results and comment on classes of failures)
 
 # Test score
 
-| Date             | ecma3       | as3         |
-| :--------------- | :---------- | :---------- |
-|  **2013-03-06**  |  709/42772  |   1212/7097 |
-|  **2013-02-28**  |  2036/41424 |   1242/7026 |
+| Date             | suite       | pass      | fail      | uxpass    | xfail      |
+| :--------------- | :---------- | --------: | --------: | --------: | ---------: |
+|  **2013-03-27**  | **ecma3**   | 36842     |  0        | 465       | 731        |
+|                  | **as3**     | 7967      |  0        | 46        | 873        |
+|  **2013-03-06**  | **ecma3**   | 42772     |  709      | 0         | 0          |
+|                  | **as3**     | 7097      |  1212     | 0         | 0          |
+|  **2013-02-28**  | **ecma3**   | 41424     |  2036     | 0         | 0          |
+|                  | **as3**     | 7026      |  1242     | 0         | 0          |
 
-**NOTE:** data represents failures/passes
+**NOTE:** uxpass = uxpass; xfail = expected fails
+**NOTE:** The test harness was cleaned up as of 3/27 so the smaller number of ecma3 tests reflects those that were excluded.
 
 # Causes of failures
 
