@@ -6,4 +6,4 @@ Here is a link to a spreadsheet of all function calls made when loading the yout
 
 **Good news:** Of the 1500 or so calls, only about 135 are to the Flash API.
 
-**Bad news:** We probably need to implement at least 135 Flash API methods to get YouTube working.
+**Bad news:** We still need to implement some subset of those 135 Flash API methods to get YouTube working. Question is, which are already implemented?
