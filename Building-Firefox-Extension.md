@@ -14,7 +14,7 @@ $ make build-playerglobal
 $ make build-extension
 ```
 
-The `extension/firefox/build/shumway.xpi` shall be created.
+The `build/firefox/shumway.xpi` shall be created.
 
 # Installing the XPI
 
