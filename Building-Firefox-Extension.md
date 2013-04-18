@@ -26,4 +26,6 @@ Open the browser on the page with flash movies. You shall see the Shumway extens
 
 For Firefox 21 and up, the extension is shown only when the click-to-play is enabled (and native Flash plug-in is installed). There is a way to bypass this check and always show the Shumway extension instead of the plug-in: open "about:config" and add a new boolean preference "shumway.ignoreCTP" with value "true" (restart of the extension or Firefox is required).
 
+See also [[Debugging and Configuring Shumway]].
+
 
