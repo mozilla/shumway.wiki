@@ -19,10 +19,16 @@ The inspector accepts number of arguments in the query string:
 - `async` - if `true` is specified, the inspector will use progressive loading of the file;
 - `paused` - if `true` is specified, the movie will be opened paused, use Command/Ctrl+F8 to start running;
 - `size` - specifies the size of the movie in the `<width>x<height>` format (e.g. `320x240`);
-- `yt` - allows to specify video ID and open youtube video by sniffing flashvars from the HTML page, requires systemXHR permission.
+- `yt` - allows to specify video ID and open youtube video by sniffing flashvars from the HTML page, requires systemXHR permission (see how to enable permissions at https://github.com/mozilla-b2g/gaia/blob/master/apps/email/README.md).
 
 All (other) parameters will be treated as flash movie parameters (flashvars).
 
 ## Using the Extension
 
-TBD
+The additional configuration parameters can be set in the about:config to change the default Shumway behavior:
+
+- `shumway.ignoreCTP` (boolean) - for Firefox 21 and up, the extension is shown only when the click-to-play is enabled (and native Flash plug-in is installed). Set the value of this key to `true` to bypass this check and always show the Shumway extension instead of the plug-in;
+- `shumway.simpleMode` (boolean) - if `true` is specified, the simple HTML page with two button will be shown (Shumway and Flash);
+- `shumway.dummyMode` (boolean) - if `true` is specified, replaces the movie with bouncing ball animation;
+- `shumway.whitelist` (string) - comma-separated list for the sites/domains that can be accessed using URLStream/NetStream objects, if the requested originated to the different from the movie domain;
+- `shumway.external` (boolean) - if `true` is specified, allows movie to communicated with the web page using the ExternalInterface.
