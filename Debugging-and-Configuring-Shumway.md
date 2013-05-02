@@ -31,4 +31,4 @@ The additional configuration parameters can be set in the about:config to change
 - `shumway.simpleMode` (boolean) - if `true` is specified, the simple HTML page with two button will be shown (Shumway and Flash);
 - `shumway.dummyMode` (boolean) - if `true` is specified, replaces the movie with bouncing ball animation;
 - `shumway.whitelist` (string) - comma-separated list for the sites/domains that can be accessed using URLStream/NetStream objects, if the requested originated to the different from the movie domain;
-- `shumway.external` (boolean) - if `true` is specified, allows movie to communicated with the web page using the ExternalInterface.
+
