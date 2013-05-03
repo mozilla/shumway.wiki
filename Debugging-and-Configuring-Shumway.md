@@ -30,5 +30,5 @@ The additional configuration parameters can be set in the about:config to change
 - `shumway.ignoreCTP` (boolean) - for Firefox 21 and up, the extension is shown only when the click-to-play is enabled (and native Flash plug-in is installed). Set the value of this key to `true` to bypass this check and always show the Shumway extension instead of the plug-in;
 - `shumway.simpleMode` (boolean) - if `true` is specified, the simple HTML page with two button will be shown (Shumway and Flash);
 - `shumway.dummyMode` (boolean) - if `true` is specified, replaces the movie with bouncing ball animation;
-- `shumway.whitelist` (string) - comma-separated list for the sites/domains that can be accessed using URLStream/NetStream objects, if the requested originated to the different from the movie domain;
+- `shumway.whitelist` (string) - comma-separated list for the sites/domains that can be accessed using URLStream/NetStream objects, if the request originated to the different URL than movie domain;
 
