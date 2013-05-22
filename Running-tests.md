@@ -16,7 +16,7 @@ To create new references images locally, run the `make makeref` command.
 
 ## Adding new tests
 
-Edit the "test/test_manifest.json" file to add a new test. There are two types of tests: frame image comparison ("eq") and scriptable ("stas"). All tests shall have "id" and "type" attributes defined. The "id" attribute must be unique.
+Edit the "test/test_manifest.json" file to add a new test. There are two types of tests: frame image comparison ("eq"), API ("sanity") and scriptable ("stas"). All tests shall have "id" and "type" attributes defined. The "id" attribute must be unique.
 
 The frame image comparison tests shall have the following format:
 
@@ -43,6 +43,20 @@ The scriptable tests shall have the following format:
 ```
 
 where "stas" is a path to a script file (see [[example|https://github.com/mozilla/shumway/blob/master/test/swfs/trace.stas]]), "filenames" is SWF test files paths.
+
+The API/sanity tests shall have the following format:
+
+
+```
+    {  "id": "sanity-test",
+       "filenames": [
+         "sanity/default.js"
+       ],
+       "type": "sanity"
+    },
+```
+
+where "filenames" is JavaScript test files that perform basic API checks. The test fails when `console.error` is called or an exception raised (see [[example|https://github.com/mozilla/shumway/blob/master/test/sanity/sanity.js]]).
 
 ## Running AVM1/AVM2 unit tests
 
