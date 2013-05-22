@@ -10,6 +10,8 @@ The tests that are known to pass are listed in the "test/test_manifest.json" fil
 make reftest
 ```
 
+This command requires reference images that are created by the `make makeref` (see section below). Normal practice is to create/update reference images before the change (baseline) and then to verify the changes by running the reference tests.
+
 ## Making new reference images
 
 To create new references images locally, run the `make makeref` command.
