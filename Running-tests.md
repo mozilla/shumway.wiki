@@ -56,7 +56,7 @@ The API/sanity tests shall have the following format:
     },
 ```
 
-where "filenames" is JavaScript test files that perform basic API checks. The test fails when `console.error` is called or an exception raised (see [[example|https://github.com/mozilla/shumway/blob/master/test/sanity/sanity.js]]).
+where "filenames" is JavaScript test files that perform basic API checks. A test fails when `console.error` is called or an exception raised (see [[example|https://github.com/mozilla/shumway/blob/master/test/sanity/sanity.js]]).
 
 ## Running AVM1/AVM2 unit tests
 
