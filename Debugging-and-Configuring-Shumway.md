@@ -15,7 +15,7 @@ The inspector has several push buttons:
 
 The inspector accepts number of arguments in the query string:
 
-- `rfile` - loads and opens specified SWF file, e.g. http://localhost:8000/examples/inspector/inspector.html?rfile=../examples/racing/race3.swf will automatically open and run race3 file;
+- `rfile` - loads and opens specified SWF file, e.g. http://localhost:8000/examples/inspector/inspector.html?rfile=../examples/racing/race3.swf will automatically open and run race3 file. `rfile` can accept [[sanity tests|https://github.com/mozilla/shumway/wiki/Running-tests#adding-new-tests]] or ABC files as an input;
 - `async` - if `true` is specified, the inspector will use progressive loading of the file;
 - `paused` - if `true` is specified, the movie will be opened paused, use Command/Ctrl+F8 to start running;
 - `size` - specifies the size of the movie in the `<width>x<height>` format (e.g. `320x240`);
