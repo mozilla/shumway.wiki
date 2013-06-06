@@ -2,7 +2,8 @@ Flash is a lot of things. The best way to think of it is that it's just a web br
 
 Let's dissect the Flash player:
 
-[[img/flash-player.png|width=600px]]
+[[img/flash-player.png|width=500px]]
+[[img/html.png|width=500px]]
 
 It's made up of a lot of different pieces, many of which are redundant:
 
