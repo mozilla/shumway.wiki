@@ -60,12 +60,34 @@ The API/sanity tests shall have the following format:
 
 where "filenames" is JavaScript test files that perform basic API checks. A test fails when `console.error` is called or an exception raised (see [[example|https://github.com/mozilla/shumway/blob/master/test/sanity/sanity.js]]).
 
-## Running AVM1/AVM2 unit tests
+## Running AVM1 unit tests
 
-The following command runs tests for the AVM1 and AVM2:
+The following command runs tests for the AVM1:
 
 ```
-make test
+make test-avm1
 ```
+
+The tests are located in the "src/avm1/tests/" folder.
 
 See also [[Running swfdec tests]]
+
+## Running AVM2 unit tests
+
+The following command runs tests for the AVM2:
+
+```
+make test-avm2
+```
+
+The tests are located in the "src/avm2/tests/regress/correctness/pass/" folder.
+
+## Running jshint
+
+The jshint (linting tool) can be run using:
+
+```
+make lint
+```
+
+See also [[Style Guide]].
