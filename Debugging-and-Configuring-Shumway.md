@@ -25,7 +25,7 @@ All (other) parameters will be treated as flash movie parameters (flashvars).
 
 ## Using the Extension
 
-The additional configuration parameters can be set in the about:config to change the default Shumway behavior:
+The additional configuration parameters can be set in the about:config to change the default Shumway behavior (when a parameter is absent, create a new one):
 
 - `shumway.ignoreCTP` (boolean) - for Firefox 21 and up, the extension is shown only when the click-to-play is enabled (see the setting below). Set the value of this key to `true` to bypass this check and always show the Shumway extension instead of the plug-in (the browser must be restarted when this setting is modified);
 - `plugins.click_to_play` (boolean) - enables click-to-play (requires native Flash plug-in to be installed), also for Firefox 23, on about:addons plugins tab, set "Shockwave Flash" to "Ask to Activate";
