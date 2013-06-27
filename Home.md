@@ -63,17 +63,9 @@ The shumway project is currently in active development and many SWF features are
 
 ## Modules
 
-### AVM1: Action Script 1 & 2 VM (AVM1)
-
-TBD
-
 ### AVM2: Action Script 3 VM (AVM2)
 
 [[Getting Started with AVM2]]
-
-### Flash Core: SWF file parser & renderer
-
-TBD
 
 ## Contributing
 
