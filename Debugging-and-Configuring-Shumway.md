@@ -32,4 +32,6 @@ The additional configuration parameters can be set in the about:config to change
 - `shumway.simpleMode` (boolean) - if `true` is specified, the simple HTML page with two button will be shown (Shumway and Flash);
 - `shumway.dummyMode` (boolean) - if `true` is specified, replaces the movie with bouncing ball animation;
 - `shumway.whitelist` (string) - comma-separated list for the sites/domains that can be accessed using URLStream/NetStream objects, if the request originated to the different URL than movie domain;
-
+- `shumway.appCompiler (boolean) - if `true` is specified, enables compiler for the flash AVM2 byte code in the SWF files (default is `true`);
+- `shumway.sysCompiler (boolean) - if `true` is specified, enables compiler for the system libraries (default is `false`);
+- `shumway.verifier (boolean) - if `true` is specified, enables variable type verification and execution optimization for the compiler (default is `true`);
