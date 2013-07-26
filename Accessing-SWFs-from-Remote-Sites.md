@@ -22,3 +22,27 @@ Header set Access-Control-Allow-Headers "If-Modified-Since"
 
 It will be possible to play file at www.areweflashyet.com using mozilla.github.io's inspector: [[http://mozilla.github.io/shumway/examples/inspector/inspector.html?rfile=http%3A//www.areweflashyet.com/shumway/examples/pac/pac3.swf]] (Please notice the ':' character is replaced by '%3A' code)
 
+## Enable System XHR in Firefox
+
+WARNING: This method opens the HTTP access for any script located at www.areweflashyet.com. Please use it with care and only on non-production systems.
+
+If you trust www.areweflashyet.com, you can allow unlimited access for scripts from this host. Open the error console (Web Developer->Browser/Error Console) and execute:
+
+```
+host = 'http://www.areweflashyet.com';
+perm = Components.classes["@mozilla.org/permissionmanager;1"]
+                 .createInstance(Components.interfaces.nsIPermissionManager);
+ios = Components.classes["@mozilla.org/network/io-service;1"]
+                .getService(Components.interfaces.nsIIOService);
+uri = ios.newURI(host, null, null);
+perm.add(uri, 'systemXHR', 1); /* Use 0 to revoke the permission */
+'Successfully added systemXHR permissions for '+host;
+```
+
+Now you can access [[http://www.areweflashyet.com/shumway/examples/inspector/inspector.html?rfile=http%3A//mozilla.github.io/shumway/examples/pac/pac3.swf]]
+
+## Disable Web Security in the Chrome
+
+WARNING: This method opens the unlimited HTTP access for any script. Please use it with care and only on non-production systems.
+
+Running Chrome executable with ` --disable-web-security` switch disables restrictions introduced by CORS. You can specify any URL there (and any web site/script can do so as well).
