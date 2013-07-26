@@ -29,14 +29,14 @@ WARNING: _This method opens the HTTP access for any script located at www.arewef
 If you trust www.areweflashyet.com, you can allow unlimited resource access for scripts from this host. Open the error console (Web Developer->Browser/Error Console) and execute:
 
 ```
-host = 'http://www.areweflashyet.com';
+host = "http://www.areweflashyet.com";
 perm = Components.classes["@mozilla.org/permissionmanager;1"]
                  .createInstance(Components.interfaces.nsIPermissionManager);
 ios = Components.classes["@mozilla.org/network/io-service;1"]
                 .getService(Components.interfaces.nsIIOService);
 uri = ios.newURI(host, null, null);
-perm.add(uri, 'systemXHR', 1); /* Use 0 to revoke the permission */
-'Successfully added systemXHR permissions for '+host;
+perm.add(uri, "systemXHR", 1); /* Use 0 to revoke the permission */
+"Successfully added systemXHR permissions for "+host;
 ```
 
 Now you can access [[http://www.areweflashyet.com/shumway/examples/inspector/inspector.html?rfile=http%3A//mozilla.github.io/shumway/examples/pac/pac3.swf]]
