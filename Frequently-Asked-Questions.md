@@ -1,0 +1,20 @@
+* [Where can I find Shumway technology demos?](#demos)
+* [Can I install Shumway extension?](#extension)
+* [I have a Flash movie that does not work in Shumway. Can I submit it as an issue?](#issue)
+
+<a name="demos"></a>
+## Where can I find Shumway technology demos?
+
+The live demos are located at http://mozilla.github.io/shumway/ (and also mirrored at http://www.areweflashyet.com/shumway/). These are HTML5 web application and does not require any extensions or add-ons installed.
+
+<a name="extension"></a>
+## Can I install Shumway extension for Firefox?
+
+Yes, you can. The extension is published at http://www.areweflashyet.com/shumway/extension/firefox/shumway.xpi and automatically updated. The extension requires click-to-play enabled (for Firefox 21+) and Flash plugin set to "Ask to Activate" (for Firefox 23+).
+
+It is possible to configure the extension (e.g. when the Flash plugin is not installed) to ignore click-to-play settings and always show the Shumway player. See https://github.com/mozilla/shumway/wiki/Debugging-and-Configuring-Shumway#using-the-extension for more information.
+
+<a name="issue"></a>
+## I have a Flash movie that does not work. Can I submit it as an issue?
+
+Yes, but you will be requested to submit the source code. It will be really helpful, if the problematic movie is reduced to the small test case.
