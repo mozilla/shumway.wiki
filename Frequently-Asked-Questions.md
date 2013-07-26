@@ -1,6 +1,7 @@
 * [Where can I find Shumway technology demos?](#demos)
 * [Can I install Shumway extension?](#extension)
 * [I have a Flash movie that does not work in Shumway. Can I submit it as an issue?](#issue)
+* [I'm lazy to build the project. Can I still test my SWFs?](#remote)
 
 <a name="demos"></a>
 ## Where can I find Shumway technology demos?
@@ -18,3 +19,8 @@ It is possible to configure the extension (e.g. when the Flash plugin is not ins
 ## I have a Flash movie that does not work. Can I submit it as an issue?
 
 Yes, but you will be requested to submit the source code. It will be really helpful, if the problematic movie is reduced to the small test case.
+
+<a name="remote"></a>
+## I'm lazy to build the project. Can I still test my SWFs?
+
+You can use the inspector located at http://mozilla.github.io/shumway/examples/inspector/inspector.html or http://www.areweflashyet.com/shumway/examples/inspector/inspector.html. See [[Accessing SWFs from Remote Sites]] for details.
