@@ -1,6 +1,6 @@
 The inspector is published as part of the live demos at http://mozilla.github.io/shumway/examples/inspector/inspector.html (or, its mirror, http://www.areweflashyet.com/shumway/examples/inspector/inspector.html)
 
-It is possible to use the inspector from the remote web sites.  There are several ways to do so.
+It is possible to use the inspector from the remote web sites.  There are several ways to do so. There are ordered by security risk they can introduce -- read comments carefully.
 
 ## Save SWF Locally
 
