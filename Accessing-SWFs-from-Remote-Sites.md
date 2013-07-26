@@ -24,9 +24,9 @@ It will be possible to play file at www.areweflashyet.com using mozilla.github.i
 
 ## Enable System XHR in Firefox
 
-WARNING: This method opens the HTTP access for any script located at www.areweflashyet.com. Please use it with care and only on non-production systems.
+WARNING: _This method opens the HTTP access for any script located at www.areweflashyet.com. Please use it with care and only on non-production systems._
 
-If you trust www.areweflashyet.com, you can allow unlimited access for scripts from this host. Open the error console (Web Developer->Browser/Error Console) and execute:
+If you trust www.areweflashyet.com, you can allow unlimited resource access for scripts from this host. Open the error console (Web Developer->Browser/Error Console) and execute:
 
 ```
 host = 'http://www.areweflashyet.com';
@@ -43,6 +43,6 @@ Now you can access [[http://www.areweflashyet.com/shumway/examples/inspector/ins
 
 ## Disable Web Security in the Chrome
 
-WARNING: This method opens the unlimited HTTP access for any script. Please use it with care and only on non-production systems.
+WARNING: _This method opens the unlimited HTTP resource access for any script. Please use it with care and only on non-production systems._
 
 Running Chrome executable with ` --disable-web-security` switch disables restrictions introduced by CORS. You can specify any URL there (and any web site/script can do so as well).
