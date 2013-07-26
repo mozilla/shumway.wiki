@@ -1,8 +1,10 @@
 The inspector is published as part of the live demos at http://mozilla.github.io/shumway/examples/inspector/inspector.html (or, its mirror, http://www.areweflashyet.com/shumway/examples/inspector/inspector.html)
 
-It is possible to use the inspector from the remote web sites.  There are several ways to do so. There are ordered by security risk they can introduce -- read comments carefully.
+It is possible to use the inspector from the sites above, if local installation of Shumway is not possible. There are several ways to do so. There are ordered by security risk they can introduce -- read comments carefully.
 
 ## Save SWF Locally
+
+This is a safe and preferable method to test your SWFs, if it's not possible to install the Shumway locally.
 
 1. Download the SWF file;
 2. Open the inspector;
@@ -11,7 +13,7 @@ It is possible to use the inspector from the remote web sites.  There are severa
 
 ## Setting CORS HTTP Headers on the Remote Web Site
 
-The inspector allows to specify the SWF file using "rfile" query parameter. The specified file is requested using XMLHttpRequest and subject to CORS restrictions. Read more at [[http://enable-cors.org/index.html]]. It is possible to enable access located at the remote site (site that contains the SWF file) from the mozilla.github.io or www.areweflashyet.com domains.
+The inspector allows to specify the SWF file using "rfile" query parameter (see [[Debugging and Configuring Shumway]]). The specified file is requested using XMLHttpRequest and subject to CORS restrictions. Read more at [[http://enable-cors.org/index.html]]. It is possible to enable access located at the remote site (site that contains the SWF file) from the mozilla.github.io or www.areweflashyet.com domains.
 
 Example: if the .htaccess file is placed at the www.areweflashyet.com:
 
