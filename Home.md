@@ -16,6 +16,8 @@ Server: irc.mozilla.org Channel: #shumway
 
 For more detailed discussions, there is also a [mailing list](https://lists.mozilla.org/listinfo/dev-shumway)/[forum](http://groups.google.com/group/mozilla.dev.shumway).
 
+See also [[Frequently Asked Questions]].
+
 ## Getting the source
 
 The source code for Shumway and its submodules can be cloned the following way:
