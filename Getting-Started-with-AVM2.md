@@ -43,6 +43,14 @@ This should generate a file named `hello-world.abc` in the same directory as the
 js avm.js -x ../tests/hello-world.abc
 ````
 
+Note: if you have trouble executing this command, try the following instead (export your local js in utils to JS):
+
+````
+export JS=Shumway/utils/jsshell/js
+cd src/avm2/bin
+$JS avm.js -x ../tests/hello-world.abc
+````
+
 ### Running Regression Tests
 
 To run the regression tests you will first need to compile them using:
