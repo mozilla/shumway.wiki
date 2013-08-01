@@ -30,7 +30,7 @@ export BUILTINABC=tamarin-redux/generated/builtin.abc
 
 Normally AVM2 runs as part of the Flash player, but you can also run it from the command line directly using the `avm.js` script in the `Shumway/src/avm2/bin` directory.
 
-### Running Hello World
+#### Running Hello World
 
 First you will need to compile `tests/hello-world.as` using ASC. You can use ASC directly or via the provided `./shu.py asc` script:
 ````
@@ -49,7 +49,7 @@ cd src/avm2/bin
 $JS avm.js -x ../tests/hello-world.abc
 ````
 
-### Running Regression Tests
+#### Running Regression Tests
 
 To run the regression tests you will first need to compile them using:
 
