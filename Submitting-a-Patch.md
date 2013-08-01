@@ -76,3 +76,21 @@ git merge mozilla/master
 
 Resolve conflict, make commit and push branch to your repo.
 
+## Squashing the commits
+
+Sometimes you will be requested to squash you commits into one. Don't panic. First merge your branch with the master (see section above), only then:
+
+```
+# resets HEAD to the current upstream
+git checkout mozilla/master
+# merges all commits from the local branch
+git merge --no-commit --squash branch-name-to-squash
+# re-creates the branch starting from current HEAD (old commits will be lost)
+git checkout -B branch-name-to-squash
+# lets you edit the commit and checks in the changes (you can also use git commit -m "message")
+git commit -e
+# pushes the changes (in general, be careful with the --force parameter)
+git push --force origin branch-name-to-squash
+```
+
+If you don't do any merges, you can just use `git rebase -i HEAD~<n>` instead (where `<n>` is amount of commits to change).
