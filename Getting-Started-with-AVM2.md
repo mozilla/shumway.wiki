@@ -11,6 +11,25 @@ export BUILTINABC=Shumway/utils/tamarin-redux/generated/builtin.abc
 export SHELLABC=Shumway/src/avm2/generated/shell/shell.abc
 ````
 
+NOTE: If you have some problems with the tamarin install, you can skip it and replace 
+
+````
+make install-utils
+````
+
+in the development setup with 
+
+````
+make -C utils/ install-asc install-closure install-js install-node-modules install-flex-sdk
+````
+
+Then you can install and configure Tamarin separately, replacing your environment variables with the following (where tamarin-redux is the location of your tamarin installation):
+
+````
+export AVM=tamarin-redux/shell/avmshell
+export BUILTINABC=tamarin-redux/generated/builtin.abc
+````
+
 Normally AVM2 runs as part of the Flash player, but you can also run it from the command line directly using the `avm.js` script in the `Shumway/src/avm2/bin` directory.
 
 ### Running Hello World
