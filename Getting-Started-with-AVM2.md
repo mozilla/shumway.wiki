@@ -1,5 +1,3 @@
-# Getting Started with AVM2
-
 Follow [development environment installation](https://github.com/mozilla/shumway/wiki#development-environment). 
 
 Once you are done, export the following environment variables:
