@@ -1,6 +1,6 @@
 # Getting Started with AVM2
 
-NOTE: You can skip the "Installing" section if you cloned the repository and performed [[https://github.com/mozilla/shumway/wiki#development-environment]](development environment installation). This method more preferable than in the section below.
+NOTE: You can skip the "Installing" section if you cloned the repository and performed [[development environment installation]](https://github.com/mozilla/shumway/wiki#development-environment). This method more preferable than in the section below.
 
 ## Installing
 
