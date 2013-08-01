@@ -100,3 +100,5 @@ node numbers.js -i ../tests/regress/correctness/pass/ -c icv -j 8
 ````
 
 This tests AVM2 in all three configurations, if you can't pass this your PR will not be accepted.
+
+If you fix a bug, make sure to include a test case for it in the `tests/regress/correctness/pass` directory.
