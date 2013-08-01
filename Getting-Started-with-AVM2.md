@@ -28,6 +28,8 @@ export AVM=tamarin-redux/shell/avmshell
 export BUILTINABC=tamarin-redux/generated/builtin.abc
 ````
 
+And editing TAMARIN_HOME inside utils/Makefile to point to the appropriate Tamarin installation.
+
 Normally AVM2 runs as part of the Flash player, but you can also run it from the command line directly using the `avm.js` script in the `Shumway/src/avm2/bin` directory.
 
 #### Running Hello World
