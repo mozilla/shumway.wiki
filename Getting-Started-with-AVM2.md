@@ -92,3 +92,13 @@ When you're done, quickly rerun all the passing tests to make sure nothing regre
 ````
 node numbers.js -i tamarin.i.passed -c i -j 8
 ````
+
+#### Before You Submit a PR
+
+The commit hook on GitHub runs the following command:
+
+````
+node numbers.js -i ../tests/regress/correctness/pass/ -c icv -j 8
+````
+
+This tests AVM2 in all three configurations, if you can't pass this your PR will not be accepted.
