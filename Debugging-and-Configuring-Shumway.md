@@ -9,9 +9,14 @@ The inspector has several push buttons:
 - `Sys` - when pushed, the Shumway tries to compile (vs only interpret) playerglobal's byte code to JavaScript;
 - `App` - when pushed, tries to compile SWF file byte code;
 - `Verifier` - when pushed, uses additional optimization for the compiled code;
-- `Trace` - when pushed, the additional message about compilation, interpretation or property accesses will be logged in the console;
+- `Allocator` - when pushed, reduces local variables in compiled code; 
+- `Trace` - when pushed, the additional message about compilation, interpretation and frame execution will be logged in the console;
+- `Trace Calls` - when pushed, logs (non-optimized) function calls with arguments / return values;
+- `Trace Runtime` - when pushed, logs runtime events like trampolines and memoizers;
 - `Release` - when pushed, does not run debug asserts during code execution;
+- `Pre`, `Render`, `Mouse` - when pushed, enables various passes in the execution of frames;
 - `Symbols` - when pushed, displays information about symbols that are currently on stage (hover mouse to see more information).
+- `Sample` - when pushed, uses the browser's built-in profiler to sample 5 frames.
 
 The inspector accepts number of arguments in the query string:
 
