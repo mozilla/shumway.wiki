@@ -12,9 +12,9 @@ The inspector has several push buttons:
 - `Allocator` - when pushed, reduces local variables in compiled code; 
 - `Trace` - when pushed, the additional message about compilation, interpretation and frame execution will be logged in the console;
 - `Trace Calls` - when pushed, logs (non-optimized) function calls with arguments / return values;
-- `Trace Runtime` - when pushed, logs runtime events like trampolines and memoizers;
+- `Trace Runtime` - when pushed, logs detailed runtime events like trampolines and memoizers;
 - `Release` - when pushed, does not run debug asserts during code execution;
-- `Pre`, `Render`, `Mouse` - when pushed, enables various passes in the execution of frames;
+- `Pre`, `Render`, `Mouse` - when pushed, enable various stages in the execution of a frame;
 - `Symbols` - when pushed, displays information about symbols that are currently on stage (hover mouse to see more information).
 - `Sample` - when pushed, uses the browser's built-in profiler to sample 5 frames.
 
