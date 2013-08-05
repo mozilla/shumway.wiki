@@ -18,7 +18,7 @@ The inspector allows to specify the SWF file using "rfile" query parameter (see 
 Example: if the .htaccess file is placed at the www.areweflashyet.com:
 
 ```
-Header set Access-Control-Allow-Origin "http://www.areweflashyet.com"
+Header set Access-Control-Allow-Origin "http://mozilla.github.io"
 Header set Access-Control-Allow-Headers "If-Modified-Since"
 ```
 
