@@ -1,0 +1,12 @@
+Those pages might not fully work but it's nice to see how they progress.
+
+In no particular order:
+* http://www.ant-karlov.ru/games.html (Mushroomer and SantaIsComing)
+* https://www.youtube.com/watch?v=T6DJcgm3wNY (without verifier or compiler)
+* http://www.homestarrunner.com/sbemail46.html (no sound)
+* http://www.flashcartoons.org/games.php
+* http://www.adobe.com/devnet/actionscript/samples.html
+* http://unix.rulez.org/~calver/funny/swf/01-htf_spin.swf (PG-MA)
+* http://www.dawnofthefly.com/downloads/dawnofthefly_01.swf
+* http://dagobah.net/flash/xiao3.swf
+* http://fc01.deviantart.net/fs70/f/2011/081/4/f/create_a_cat_flash_game_by_neikoish-d2r4gal.swf
