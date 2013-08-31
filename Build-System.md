@@ -1,10 +1,10 @@
-The goal of the build system is to package all Shumway files into a single minified JavaScript file. The `extension/firefox/build.js` script is responsible for this. You can run the build script using:
+The goal of the build system is to package all Shumway files into a single minified JavaScript file. The `utils/builder/Makefile` script is responsible for this. You can run the build script using:
 
 ```
-node build.js content/web/scripts.js
+make -C utils/builder/ build
 ```
 
-If you open up the scripts.js file you'll notice that it's just a regular JavaScript file. This file is parsed by the `build.js` script which performs several steps:
+If you open up the `templates/scripts.js` file you'll notice that it's just a regular JavaScript file. This file is parsed by the `build.js` script which performs several steps:
 
 - Replace identifiers: ```$DEBUG``` becomes ```true``` / ```false```, or ```$SHUMWAY_HOME``` is replaced with the appropriate absolute path. (Note: All environment variables are made available and expanded in JavaScript files.)
 - Fold constant expressions: ```1 + 1``` becomes ```2```.
