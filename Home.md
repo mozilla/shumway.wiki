@@ -38,7 +38,7 @@ If you are planning to contribute or try the examples, please install:
 * Java version 1.6+;
 * and, of course, git.
 
-The additional utils (such as SpiderMonkey JS shell, Google Closure, Flex SDK, etc.) are required for AVM2 engine execution, and building the extension; and can be installed by running:
+The additional utils (such as SpiderMonkey JS shell, Closure, Flex SDK, etc.) are required for AVM2 engine execution, and building the extension; and can be installed by running:
 
 ```
 make install-utils
