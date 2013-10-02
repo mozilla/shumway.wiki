@@ -1,4 +1,4 @@
-# SHUMWAY_VIEWER_SWF_VERSION
+# SHUMWAY_SWF_VERSION
 
 ```
 0 - Unknown
@@ -9,7 +9,7 @@
 22-30 - Reserved
 ```
 
-# SHUMWAY_VIEWER_SWF_BANNER
+# SHUMWAY_SWF_BANNER
 
 ```
 0 - Other
@@ -37,7 +37,7 @@
 22 - 970x250
 ```
 
-# SHUMWAY_VIEWER_ERROR
+# SHUMWAY_ERROR
 
 ```
 0 - Unknown
@@ -46,7 +46,7 @@
 3 - Reserved
 ```
 
-# SHUMWAY_VIEWER_FEATURE_USED
+# SHUMWAY_FEATURE_USED
 
 ```
 0 - Reserved
