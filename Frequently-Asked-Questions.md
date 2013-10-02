@@ -6,7 +6,7 @@
 <a name="demos"></a>
 ## Where can I find Shumway technology demos?
 
-The live demos are located at http://mozilla.github.io/shumway/ (and also mirrored at http://www.areweflashyet.com/shumway/). These are HTML5 web application and does not require any extensions or add-ons installed.
+The live demos are located at http://mozilla.github.io/shumway/ (and also mirrored at http://www.areweflashyet.com/shumway/). These is HTML5 web application and does not require any extensions or add-ons installed.
 
 <a name="extension"></a>
 ## Can I install Shumway extension for Firefox?
