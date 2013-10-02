@@ -1,6 +1,6 @@
 * [Where can I find Shumway technology demos?](#demos)
 * [Can I install Shumway extension?](#extension)
-* [The Shumway is a part of the Firefox 27. Can I use it?](#nightly)
+* [I heard Shumway is a part of the Firefox Nightly. How can I use it](#nightly)
 * [I have a Flash movie that does not work in Shumway. Can I submit it as an issue?](#issue)
 * [I'm lazy to build the project. Can I still test my SWFs?](#remote)
 
@@ -17,9 +17,11 @@ Yes, you can. The extension is published at http://www.areweflashyet.com/shumway
 It is possible to configure the extension (e.g. when the Flash plugin is not installed) to ignore click-to-play settings and always show the Shumway player. See https://github.com/mozilla/shumway/wiki/Debugging-and-Configuring-Shumway#using-the-extension for more information.
 
 <a name="nightly"></a>
-## The Shumway is a part of the Firefox 27. Can I use it?
+## I heard Shumway is a part of the Firefox Nightly. How can I use it?
 
 The Shumway code is disabled by default (see [bug 904346](https://bugzilla.mozilla.org/show_bug.cgi?id=904346)). You have to enable it by opening the web browser at `about:config` and changing the preference `shumway.disabled` to `false`.
+
+The Nightly downloads can be found at http://nightly.mozilla.org/.
 
 <a name="issue"></a>
 ## I have a Flash movie that does not work. Can I submit it as an issue?
