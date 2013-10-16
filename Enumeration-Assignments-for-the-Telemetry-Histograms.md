@@ -55,6 +55,6 @@
 3 - SharedObject
 4 - Video
 5 - Sound
-6 - NetStream
+6 - NetConnection
 7-100 - Reserved
 ```
