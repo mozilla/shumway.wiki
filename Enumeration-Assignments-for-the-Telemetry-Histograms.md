@@ -54,7 +54,7 @@
 2 - Clipboard
 3 - SharedObject
 4 - Video
-5 - NetStream
-6 - Loader
+5 - Sound
+6 - NetStream
 7-100 - Reserved
 ```
