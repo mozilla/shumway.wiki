@@ -35,8 +35,15 @@ If you are planning to contribute or try the examples, please install:
   - for Windows, the mozilla-build [[can be modified|https://github.com/mozilla/pdf.js/wiki/Setting-up-pdf.js-Development-Environment-for-Windows]] to add git;
   - for Ubuntu 64bit you may need `install libc6-dev-i386 g++-multilib`;
 * node.js version 0.8+ (http://nodejs.org/download/);
+```
+sudo apt-get install nodejs
+```
 * Java version 1.6+;
 * and, of course, git.
+* Mercurial
+```
+sudo apt-get install mercurial
+```
 
 The additional utils (such as SpiderMonkey JS shell, Closure, Flex SDK, etc.) are required for AVM2 engine execution, and building the extension; and can be installed by running:
 
