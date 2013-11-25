@@ -36,7 +36,9 @@ The additional configuration parameters can be set in the about:config to change
 - `plugins.click_to_play` (boolean) - enables click-to-play (requires native Flash plug-in to be installed), also for Firefox 23, on about:addons plugins tab, set "Shockwave Flash" to "Ask to Activate";
 - `shumway.simpleMode` (boolean) - if `true` is specified, the simple HTML page with two button will be shown (Shumway and Flash);
 - `shumway.dummyMode` (boolean) - if `true` is specified, replaces the movie with bouncing ball animation;
+- `shumway.turboMode` (boolean) - if `true` is specified, overrides frame rate to 60 fps;
 - `shumway.whitelist` (string) - comma-separated list for the sites/domains that can be accessed using URLStream/NetStream objects, if the request originated to the different URL than movie domain;
 - `shumway.appCompiler` (boolean) - if `true` is specified, enables compiler for the flash AVM2 byte code in the SWF files (default is `true`);
 - `shumway.sysCompiler` (boolean) - if `true` is specified, enables compiler for the system libraries (default is `false`);
 - `shumway.verifier` (boolean) - if `true` is specified, enables variable type verification and execution optimization for the compiler (default is `true`);
+- `shumway.force_hidpi` (boolean) - if `true` is specified, always uses devicePixelRatio to scale canvas, e.g. looks sharper on retina displays (default is `false`);
