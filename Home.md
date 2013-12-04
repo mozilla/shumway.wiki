@@ -38,6 +38,7 @@ If you are planning to contribute or try the examples, please install:
 ```
 sudo apt-get install nodejs
 ```
+* grunt-cli (`npm install -g grunt-cli`)
 * Java version 1.6+;
 * and, of course, git.
 * Mercurial
