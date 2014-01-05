@@ -1,7 +1,3 @@
-# Style Guide
-
-_Note: This wasn't always followed, but any new code should do this._
-
 ## General
 * Indentation - 2 spaces
 * Line Length - 80 characters
