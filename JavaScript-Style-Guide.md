@@ -1,16 +1,16 @@
-## General
+### General
 * Indentation - 2 spaces
 * Line Length - 80 characters
 * Tab characters - not used to format code
 * Encoding - UTF-8 with LF as line terminator (Windows system must be configured to not use CR/LF)
 
 
-## Naming
+### Naming
 * variables and functions - lowerCamelCase
 * constructor like functions - UpperCamelCase
 * constants - ALL_UPPER_CASE_WITH_UNDERSCORES
 
-## Braces
+### Braces
 * Always use braces and put them on same line even for single line control statements
 
 ```javascript
@@ -20,11 +20,11 @@ if (someVar) {
   return null;
 }
 ```
-## Semicolon
+### Semicolon
 
 Semicolons must be always added as statement terminators.
 
-## Trailing Comma in Array and Object Literals
+### Trailing Comma in Array and Object Literals
 
 Use a trailing comma in an Array initializer ([one, two, three, ]) or object initializer ({one: 1, two: 2, three: 3, }) when the initializer represents a literal list of items that may grow or shrink overtime.
 
@@ -36,14 +36,14 @@ The motivation for this guideline is two fold:
 A note to the concerned: [1, 2].length === [1, 2,].length
 
 
-## White Space
+### White Space
 * Space after control statements (if, else, while, for, ...)
 
 ```javascript
 if (someVar) {
 ```
 
-## Equalities
+### Equalities
 * Use only strict equalities (and inequalities) in control statements, e.g.
 
 ```javascript
@@ -54,7 +54,7 @@ if (someVar === conditionA) {
 }
 ```
 
-## Classes
+### Classes
 The standard way of creating classes in Shumway is the following. Please note that by class we mean an object that is class-like. Also, note the naming of all anonymous functions.
 
 ```javascript
@@ -73,7 +73,7 @@ var ClassName = (function () {
 })();
 ```
 
-## Error Handling / Assertions
+### Error Handling / Assertions
 * Use the available error handling functions:
 ```javascript
 unexpected("..");
