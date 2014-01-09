@@ -26,9 +26,11 @@ To synchronize:
 
 5. check if any files needs to be added (`hg status`) or removed
 
-6. create a patch (e.g. via `hg diff` or `hg qnew`)
+6. create a bug at bugzilla and provide log information using `utils/get-github-log.py` utility
 
-7. if patch created and submitted to the mozilla-central, set 'mozilla-central' branch to point to current commit
+7. create a patch (e.g. via `hg diff` or `hg qnew`)
+
+8. if patch created and submitted to the mozilla-central, set 'mozilla-central' branch to point to current commit
 
   ```
   $ cd $SHUMWAY
