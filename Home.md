@@ -35,28 +35,30 @@ If you are planning to contribute or try the examples, please install:
   - for Windows, the mozilla-build [[can be modified|https://github.com/mozilla/pdf.js/wiki/Setting-up-pdf.js-Development-Environment-for-Windows]] to add git;
   - for Ubuntu 64bit you may need `install libc6-dev-i386 g++-multilib`;
 * node.js version 0.8+ (http://nodejs.org/download/);
-```
-sudo apt-get install nodejs
-```
+
+  ```
+  sudo apt-get install nodejs
+  ```
+
 * grunt-cli (`npm install -g grunt-cli`)
 * Java version 1.6+;
 * and, of course, git.
-* Mercurial
-```
-sudo apt-get install mercurial
-```
 
-The additional utils (such as SpiderMonkey JS shell, Closure, Flex SDK, etc.) are required for AVM2 engine execution, and building the extension; and can be installed by running:
+After that run `make bootstrap` to setup tools such as node.js libraries, SpiderMonkey JS shell, and Tamarin avmshell.
 
-```
-make install-utils
-```
+Additional utils might be needed:
+* For Tamarin's AVM2 tests:
 
-Tamarin (AVM Shell and tests) is required for AVM2 testing, it can installed by running:
+  ```
+  sudo apt-get install mercurial
+  make -C utils/ install-tamarin-src install-tamarin-tests
+  ```
+* Flex SDK tools:
 
-```
-make install-tamarin
-```
+  ```
+  make -C utils/ install-flex-sdk
+  ```
+
 
 ## Build System
 
