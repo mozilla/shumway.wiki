@@ -16,7 +16,7 @@ By default, the tests are run using the sources files located in the "src/" fold
 
 ## Making new reference images
 
-To create new references images locally, run the `make reftest` command.
+To create new references images locally, run the `make makeref` command.
 
 ## Adding new tests
 
