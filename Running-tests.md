@@ -64,15 +64,7 @@ where "filenames" is JavaScript test files that perform basic API checks. A test
 
 ## Running AVM1 unit tests
 
-The following command runs tests for the AVM1:
-
-```
-make test-avm1
-```
-
-The tests are located in the "src/avm1/tests/" folder.
-
-See also [[Running swfdec tests]]
+See [[Running swfdec tests]]
 
 ## Running AVM2 unit tests
 
