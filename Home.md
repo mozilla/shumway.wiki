@@ -60,6 +60,10 @@ Additional utils might be needed:
   ```
 
 
+## Big Picture
+
+To find your way around the code and gain a better understanding of all the Shumway components see the [[Big Picture]].
+
 ## Build System
 
 Overview of the [[Build System]]
