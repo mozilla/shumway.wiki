@@ -16,9 +16,9 @@
 
 13. Most of the Shumway subsystems are designed to work independently. The Player is a place where they are all brought together. This is responsible for loading `.swf` and processing events and communicating with the rendering engine.
 
-21. Shumway can be used from JavaScript directly, not only through ActionScript3. This makes it easy to write unit tests and even new content that relies on the well known and understood Flash APIs.
+21. Shumway can be used from JavaScript directly, not only through ActionScript3. This makes it easy to write unit tests and even new content that relies on the well known and understood Flash APIs. See, `src/test/unit/*.js`
 
-14. Shumway is designed to run in a Worker thread so as not to jank the main rendering thread. This means we can't make use of any APIs that are only available on the main thread. The Remoting Player (14) that lives in the worker and the Remoting GFX (15) module communicate via post message, sending across drawing commands and user input.
+14. Shumway is designed to run in a Worker thread so as not to jank the main rendering thread. This means we can't make use of any APIs that are only available on the main thread. The Remoting Player (14) that lives in the worker and the Remoting GFX (15) module communicate via post message, sending across drawing commands and user input. Most of the remoting code is in `src/player`.
 
-16. Flash uses a retained mode drawing API which manages a display list (a tree of DisplayObjects and DisplayObjectContainers). This display list is synchronized with a Frame Tree (17) that lives on the main thread. The GFX backend (18) is responsible for drawing the frame tree whenever it changes. There are currently two rendering backends: a WebGL backend (19) and a Canvas2D backend (20).
+16. Flash uses a retained mode drawing API which manages a display list (a tree of DisplayObjects and DisplayObjectContainers). This display list is synchronized with a Frame Tree (17) that lives on the main thread. The GFX backend (18) `src/gfx` is responsible for drawing the frame tree whenever it changes. There are currently two rendering backends: a WebGL backend (19) and a Canvas2D backend (20).
 
