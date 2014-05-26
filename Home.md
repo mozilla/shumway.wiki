@@ -6,7 +6,7 @@ Shumway is an HTML5 technology experiment that explores building a faithful and 
 
 ## Online Demos
 
-Online demos and links to an installable Firefox extension can be found at http://mozilla.github.com/shumway/
+Online demos and links to an installable Firefox extension can be found at http://www.areweflashyet.com/
 
 ## The Shumway Community
 
