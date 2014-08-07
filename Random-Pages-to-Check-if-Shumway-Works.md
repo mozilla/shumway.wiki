@@ -2,6 +2,7 @@ Those pages might not fully work but it's nice to see how they progress.
 
 In no particular order:
 * http://www.homestarrunner.com/
+* http://www.adamatomic.com/canabalt/
 * http://www.ant-karlov.ru/games.html (Mushroomer and SantaIsComing)
 * http://dagobah.net/flash/Tarboy.swf
 * https://www.youtube.com/watch?v=T6DJcgm3wNY (without verifier or compiler)
