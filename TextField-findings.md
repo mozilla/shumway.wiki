@@ -15,3 +15,7 @@ All formatting is repeated for every paragraph. That is, the `<p>` tag (and, opt
 Paragraph-formatting is spread out over three different tags: `<textformat>`, `<p>` and `<font>`. These are all always nested in the given order. `<p>` is always present and always contains the `align` attribute. `<font>` is also always present and always contains the attributes `color`, `letterspacing` and `kerning`, whereas `<textformat>` is only present if the values differ from the builtin defaults.
 
 Setting any formatting that is expressed using `<textformat>` or `<p>` attributes will apply to the entire paragraph, even if the start and end indices lie full within the paragraph.
+
+Setting htmlText on TextFields created from symbols resets bold and italic properties of the default text format.
+
+When settting defaultTextFormat to a new value, properties with non-null values do not override the current format.
