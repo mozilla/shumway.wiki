@@ -1,17 +1,8 @@
-# Setting up a development environment
-
-(If you have typical build environment for the Firefox set, you are fine.)
-
-If running the first time, setup the playerglobal swf library:
-
-```
-$ make build-playerglobal
-```
 
 # Building the XPI
 
 ```
-$ make build-extension
+$ grunt firefox
 ```
 
 The `build/firefox/shumway.xpi` shall be created.
