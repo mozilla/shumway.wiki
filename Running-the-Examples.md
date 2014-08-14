@@ -2,15 +2,15 @@
 
 # Running AS2 Examples
 
-If running the first time, setup the playerglobal swf library:
+If running the first time or after update, compile sources:
 
 ```
-$ make build-playerglobal
+$ grunt shu
 ```
 
 Start a web server:
 ```
-$ make server
+$ grunt server
 ```
 
 ## Running Racing Demo
