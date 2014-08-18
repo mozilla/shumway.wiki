@@ -6,6 +6,10 @@ The swfdec tests can be cloned by running the `make -C utils/ install-swfdec` co
 
 ## Running the tests
 
-The tests that are known to pass are listed in the "test/swfdec_test_manifest.json" file and can be run using `grunt tracetest-swfdec` command.
+The tests that are known to pass are listed in the "test/swfdec_test_manifest.json" file and can be run using the following command:
+
+```
+grunt tracetest-swfdec
+```
 
 See also [[Running tests]]
