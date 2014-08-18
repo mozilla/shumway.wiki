@@ -62,6 +62,20 @@ The API/sanity tests shall have the following format:
 
 where "filenames" is JavaScript test files that perform basic API checks. A test fails when `console.error` is called or an exception raised (see [[example|https://github.com/mozilla/shumway/blob/master/test/sanity/sanity.js]]).
 
+## Running trace tests
+
+The scriptable ('stas') tests can be run in headless mode. There is `test_manifest_trace.json` that keeps track of them. To run those tests execute:
+
+```
+grunt tracetest
+```
+
+Or
+
+```
+node ./test/trace_test_run.js [<paths_to_swfs>]
+```
+
 ## Running AVM1 unit tests
 
 See [[Running swfdec tests]]
