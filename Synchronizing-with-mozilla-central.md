@@ -1,4 +1,23 @@
-To synchronize:
+## To synchronize:
+
+1. pull newest versions of:
+  - mozilla-central (e.g. `cd $MOZILLA-CENTRAL; hg pull; hg update`);
+  - Shumway (e.g. `cd $SHUMWAY; git fetch mozilla; git checkout mozilla/master`)
+
+2. Older Shumway version can be found at `$MOZILLA-CENTRAL/browser/extensions/shumway/content/version.txt`
+
+3. Run automatic build of the baseline and current master to generate diff:
+  - `grunt mozcentralshu --baseline=SHA_FROM_STEP2`
+
+4. Apply 'build/mozcentral.diff' to the mozilla-central:
+
+  ```
+  $ cd $MOZILLA-CENTRAL
+  $ hg import --no-commit $SHUMWAY/build/mozcentral.diff 
+  ```
+
+
+## To synchronize without diff:
 
 1. pull newest versions of:
   - mozilla-central (e.g. `cd $MOZILLA-CENTRAL; hg pull; hg update`);
