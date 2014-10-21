@@ -42,3 +42,4 @@ The additional configuration parameters can be set in the about:config to change
 - `shumway.verifier` (boolean) - if `true` is specified, enables variable type verification and execution optimization for the compiler (default is `true`);
 - `shumway.force_hidpi` (boolean) - if `true` is specified, always uses devicePixelRatio to scale canvas, e.g. looks sharper on retina displays (default is `false`);
 - `shumway.hud` (boolean) - if `true` is specified, shows frame/performance counters;
+- `shumway.enableForPrivate` (boolean) - if `true` is specified, enables Shumway in Private Browsing mode;
