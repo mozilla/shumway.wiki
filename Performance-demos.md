@@ -9,3 +9,4 @@ in the inspector:
 
 "headless"
 * startup - utils/jsshell/js build/ts/shell.js -x examples/as3_tiger/tiger.swf
+* actionscript 2 and avm2 runtime - utils/jsshell/js build/ts/shell.js -x test/swfs/add.swf
