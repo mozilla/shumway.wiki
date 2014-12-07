@@ -30,25 +30,27 @@ export BUILTINABC=tamarin-redux/generated/builtin.abc
 
 And editing TAMARIN_HOME inside utils/Makefile to point to the appropriate Tamarin installation.
 
-Normally AVM2 runs as part of the Flash player, but you can also run it from the command line directly using the `avm.js` script in the `Shumway/src/avm2/bin` directory.
+Normally AVM2 runs as part of the Flash player, but you can also run it from the command line directly. First you have to compile Shumway:
+````
+grunt shu
+````
+
+Then you can run `.abc` and `.swf` files from the command line using the `build/ts/shell.js` script:
+````
+js build/ts/shell.js -s -x test/avm2/pass/xml.abc
+````
+
+Usually you'll want to pass the `-x` and `-s` flags for executing a file and loading the shell infrastructure, respectively. A full list of command line arguments is available using `-h`.
 
 #### Running Hello World
 
-First you will need to compile `tests/hello-world.as` using ASC. You can use ASC directly or via the provided `./shu.py asc` script:
+First you will need to compile `tests/hello-world.as` using ASC. You can use ASC directly or via the provided `src/avm2/bin/shu.py asc` script:
 ````
-./shu.py asc -builtin ../tests/hello-world.as
+src/avm2/bin/shu.py asc -builtin src/avm2/tests/hello-world.as
 ````
-This should generate a file named `hello-world.abc` in the same directory as the source file. You can now execute it using Shumway AVM2:
+This should generate a file named `hello-world.abc` in the same directory as the source file. You can now, if you have built Shumway as described above, execute it using Shumway AVM2:
 ````
-js avm.js -x ../tests/hello-world.abc
-````
-
-Note: if you have trouble executing this command, try the following instead (export your local js in utils to JS):
-
-````
-export JS=Shumway/utils/jsshell/js
-cd src/avm2/bin
-$JS avm.js -x ../tests/hello-world.abc
+js build/ts/shell.js -x src/avm2/tests/hello-world.abc
 ````
 
 #### Running Regression Tests
@@ -56,13 +58,14 @@ $JS avm.js -x ../tests/hello-world.abc
 To run the regression tests you will first need to compile them using:
 
 ````
+cd src/avm2/bin
 ./shu.py build-tests
 ````
 
-To execute them use the `numbers.js` script:
+To execute them use the `numbers.js` script (from the repository's top-level directory:
 
 ````
-node numbers.js -i ../tests/regress/correctness/pass/ -c i -j 8
+node src/shell/numbers.js -i src/avm2/tests/regress/correctness/pass/ -c i -j 8
 ````
 
 This will run all the tests in the tests in the `tests/regress/correctness/pass/` directory under the interpreter configuration using `8` threads.
@@ -77,28 +80,28 @@ There are many features that are not implemented. To find something to work on d
 To find bugs to fix, run all the tamarin test cases using:
 
 ````
-node numbers.js -i ../tests/tamarin/ -c i -j 8
+node src/shell/numbers.js -i src/avm2/tests/tamarin/ -c i -j 8
 ````
 
 You can exclude the tests that pass by maintaining a list of passing tests 'tamarin.i.passed' and then use the command:
 
 ````
-node numbers.js -i ../tests/tamarin/ -e tamarin.i.passed -c i -j 8
+node src/shell/numbers.js -i src/avm2/tests/tamarin/ -e src/avm2/bin/tamarin.i.passed -c i -j 8
 ````
-This runs all tests in the `../tests/tamarin` directory except for those listed in `tamarin.i.passed`. If you get a test case to pass, append it to the `tamarin.i.passed` list.
+This runs all tests in the `src/avm2/tests/tamarin` directory except for those listed in `tamarin.i.passed`. If you get a test case to pass, append it to the `tamarin.i.passed` list.
 
 When you're done, quickly rerun all the passing tests to make sure nothing regressed:
 
 ````
-node numbers.js -i tamarin.i.passed -c i -j 8
+node src/shell/numbers.js -i src/avm2/tamarin.i.passed -c i -j 8
 ````
 
 #### Before You Submit a PR
 
-The commit hook on GitHub runs the following command:
+The commit hook on GitHub runs the following command in the repository's top-level directory:
 
 ````
-node numbers.js -i ../tests/regress/correctness/pass/ -c icv -j 8
+grunt test
 ````
 
 This tests AVM2 in all three configurations, if you can't pass this your PR will not be accepted.
