@@ -1,33 +1,3 @@
-## Using the Inspector
-
-The inspector provided as one of the examples. The local web server shall be used to open the inspector web page -- the files/resources are loaded using XMLHttpRequest, which is not working for local file system. The local web server can be created by the `python -m SimpleHTTPServer` (or `make server`) command.
-
-The inspector is located in the examples/inspector folder and can be opened in the browser using e.g. http://localhost:8000/examples/inspector/inspector.html url. The "Open File" button can be used to open SWF and ABC files from the local system.
-
-The inspector has several push buttons:
-
-- `Sys` - when pushed, the Shumway tries to compile (vs only interpret) playerglobal's byte code to JavaScript;
-- `App` - when pushed, tries to compile SWF file byte code;
-- `Verifier` - when pushed, uses additional optimization for the compiled code;
-- `Allocator` - when pushed, reduces local variables in compiled code; 
-- `Trace` - when pushed, the additional message about compilation, interpretation and frame execution will be logged in the console;
-- `Trace Calls` - when pushed, logs (non-optimized) function calls with arguments / return values;
-- `Trace Runtime` - when pushed, logs detailed runtime events like trampolines and memoizers;
-- `Release` - when pushed, does not run debug asserts during code execution;
-- `Pre`, `Render`, `Mouse` - when pushed, enable various stages in the execution of a frame;
-- `Symbols` - when pushed, displays information about symbols that are currently on stage (hover mouse to see more information).
-- `Sample` - when pushed, uses the browser's built-in profiler to sample 5 frames.
-
-The inspector accepts number of arguments in the query string:
-
-- `rfile` - loads and opens specified SWF file, e.g. http://localhost:8000/examples/inspector/inspector.html?rfile=../examples/racing/race3.swf will automatically open and run race3 file. `rfile` can accept [[sanity tests|https://github.com/mozilla/shumway/wiki/Running-tests#adding-new-tests]] or ABC files as an input;
-- `async` - if `true` is specified, the inspector will use progressive loading of the file;
-- `paused` - if `true` is specified, the movie will be opened paused, use Command/Ctrl+F8 to start running;
-- `size` - specifies the size of the movie in the `<width>x<height>` format (e.g. `320x240`);
-- `yt` - allows to specify video ID and open youtube video by sniffing flashvars from the HTML page, requires systemXHR permission (see how to enable permissions at https://github.com/mozilla-b2g/gaia/blob/master/apps/email/README.md).
-
-All (other) parameters will be treated as flash movie parameters (flashvars).
-
 ## Using the Extension
 
 The additional configuration parameters can be set in the about:config to change the default Shumway behavior (when a parameter is absent, create a new one):
@@ -44,4 +14,19 @@ The additional configuration parameters can be set in the about:config to change
 - `shumway.enableForPrivate` (boolean) - if `true` is specified, enables Shumway in Private Browsing mode;
 - `shumway.externalInterface.trace` - if `true` is specified, traces external interface calls;
 - `shumway.swf.whitelist` (string) - (starting Firefox 38, see [bug 870553](https://bugzilla.mozilla.org/show_bug.cgi?id=870553)) comma-separated list of the patterns for urls of the SWFs or/and pages. An example for SWF url pattern is `http://example.org/*.swf` and an example for page url pattern is `@http://example.org/movies/*`. The space can be use to combine these two, e.g. `@http://example.org/movies/* http://example.org/*.swf`. Multiple entries can be used as `@http://example.com/movies/*,http://example.org/*.swf`;
+
+## Using the Inspector
+
+The inspector provided as one of the examples. The local web server shall be used to open the inspector web page -- the files/resources are loaded using XMLHttpRequest, which is not working for local file system. The local web server can be created by the `grunt server` (or `python -m SimpleHTTPServer`) command.
+
+The inspector is located in the examples/inspector folder and can be opened in the browser using e.g. http://localhost:8000/examples/inspector/inspector.html url. The "Open File" button can be used to open SWF and ABC files from the local system.
+
+The inspector has "Setting" tab on the right to specify various operation modes and settings.
+
+Also the inspector accepts number of arguments in the query string:
+
+- `rfile` - loads and opens specified SWF file, e.g. http://localhost:8000/examples/inspector/inspector.html?rfile=../examples/racing/race3.swf will automatically open and run race3 file. `rfile` can accept [[sanity tests|https://github.com/mozilla/shumway/wiki/Running-tests#adding-new-tests]] or ABC files as an input;
+- `flashvars` - flash movie parameters;
+- `yt` - allows to specify video ID and open youtube video by sniffing flashvars from the HTML page, requires systemXHR permission (see how to enable permissions at https://github.com/mozilla-b2g/gaia/blob/master/apps/email/README.md).
+
 
