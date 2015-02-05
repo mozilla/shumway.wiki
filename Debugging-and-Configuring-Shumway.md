@@ -34,7 +34,6 @@ The additional configuration parameters can be set in the about:config to change
 
 - `shumway.ignoreCTP` (boolean) - for Firefox 21 and up, the extension is shown only when the click-to-play is enabled (see the setting below). Set the value of this key to `true` to bypass this check and always show the Shumway extension instead of the plug-in (the browser must be restarted when this setting is modified);
 - `plugins.click_to_play` (boolean) - enables click-to-play (requires native Flash plug-in to be installed), also for Firefox 23, on about:addons plugins tab, set "Shockwave Flash" to "Ask to Activate";
-- `shumway.simpleMode` (boolean) - if `true` is specified, the simple HTML page with two button will be shown (Shumway and Flash);
 - `shumway.turboMode` (boolean) - if `true` is specified, overrides frame rate to 60 fps;
 - `shumway.whitelist` (string) - comma-separated list for the sites/domains that can be accessed using URLStream/NetStream objects, if the request originated to the different URL than movie domain;
 - `shumway.appCompiler` (boolean) - if `true` is specified, enables compiler for the flash AVM2 byte code in the SWF files (default is `true`);
