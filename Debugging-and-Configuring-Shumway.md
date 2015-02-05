@@ -14,6 +14,10 @@ The additional configuration parameters can be set in the about:config to change
 - `shumway.enableForPrivate` (boolean) - if `true` is specified, enables Shumway in Private Browsing mode;
 - `shumway.externalInterface.trace` - if `true` is specified, traces external interface calls;
 - `shumway.swf.whitelist` (string) - (starting Firefox 38, see [bug 870553](https://bugzilla.mozilla.org/show_bug.cgi?id=870553)) comma-separated list of the patterns for urls of the SWFs or/and pages. An example for SWF url pattern is `http://example.org/*.swf` and an example for page url pattern is `@http://example.org/movies/*`. The space can be use to combine these two, e.g. `@http://example.org/movies/* http://example.org/*.swf`. Multiple entries can be used as `@http://example.com/movies/*,http://example.org/*.swf`;
+- `dom.mozBrowserFramesEnabled` (boolean) - if `true`, enables mozBrowser attribute for iframe, and allows Shumway instances to be opened out-of-process;
+- `shumway.rtmp.enabled` (boolean) - if `true`, RTMP communications is enabled.
+- `dom.mozTCPSocket.enabled` (boolean) - if `true`, enables mozTCPSocket, when RTMP is used this object is needed for "rtmp" and "rtmps" protocols;
+
 
 ## Using the Inspector
 
