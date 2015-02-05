@@ -43,3 +43,6 @@ The additional configuration parameters can be set in the about:config to change
 - `shumway.force_hidpi` (boolean) - if `true` is specified, always uses devicePixelRatio to scale canvas, e.g. looks sharper on retina displays (default is `false`);
 - `shumway.hud` (boolean) - if `true` is specified, shows frame/performance counters;
 - `shumway.enableForPrivate` (boolean) - if `true` is specified, enables Shumway in Private Browsing mode;
+- `shumway.externalInterface.trace` - if `true` is specified, traces external interface calls;
+- `shumway.swf.whitelist` (string) - (starting Firefox 38, see [bug 870553](https://bugzilla.mozilla.org/show_bug.cgi?id=870553)) comma-separated list of the patterns for urls of the SWFs or/and pages. An example for SWF url pattern is `http://example.org/*.swf` and an example for page url pattern is `@http://example.org/movies/*`. The space can be use to combine these two, e.g. `@http://example.org/movies/* http://example.org/*.swf`. Multiple entries can be used as `@http://example.com/movies/*,http://example.org/*.swf`;
+
