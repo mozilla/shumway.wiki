@@ -22,4 +22,7 @@ If you know the URL of the SWF, you can set "remoteSWF" option as well, otherwis
 
 ## Initiate Debugging
 
-Open Firefox with the extension configured for debugging, and open the page you are trying to debug. If you did not, provide "remoteSWF" option (see above), click "Debug this SWF" in the context menu and this option will be set automatically. Refresh the page.
+Open Firefox with the extension configured for debugging, and open the page you are trying to debug. If you did not, provide "remoteSWF" option (see above), click "Debug this SWF" in the context menu and this option will be set automatically. You will see the green placeholder if the SWF started debugging in the inspector.
+
+The inspector is configured to restart the web page (see "remoteAutoReload" options) when inspector UI is reloaded.
+
