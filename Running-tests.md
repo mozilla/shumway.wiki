@@ -88,7 +88,7 @@ The following command runs tests for the AVM2:
 grunt exec:test_avm2_quick
 ```
 
-The tests are located in the "test/avm2/pass/" folder. See [[Compiling and running SWF ABC files]] to compile and run AS files.
+The tests are located in the "test/avm2/pass/" folder. See [[Compiling and running SWF and ABC files]] to compile and run AS files.
 
 ## Running tslint
 
