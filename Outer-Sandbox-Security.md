@@ -16,9 +16,21 @@ The gfx component is responsible only to parse and display the data provided by 
 
 JavaScript prefers asynchronous method of communication between systems. The gfx and player components use this type of communication in most of the case. However in some cases the player component has to send synchronous requests to the gfx component.
 
+## CORS vs crossdomain.xml
+
+Flash player's cross-domain file loading use crossdomain.xml as a policy file instead of cross-origin resource sharing (CORS) HTTP headers (as web browsers do). But they serve the similar goal: to control how resources are requested/shared across remote domains.
+
+Before SWF player requests a remote file, it requests a crossdomain.xml file from the web server root (master policy file) to verify if access is enabled. Then it proceeds with main request. In comparison with CORS, a web browser performs a HTTP request and checks the HTTP headers of the response.
+
+It is possible to not perform policy file verification or not use the verification result for video and image files (just to enforce that on reading pixel data back), but Shumway does not support that yet (see "Restrictions to the Flash Security Model" section below) and errors on initial loading of such files.
+
+
+
 # Deployment in the Firefox Extension
 
 A Firefox extension extends functionality of the browsers and has the same virtually unrestricted rights to access system resources such as any network site, clipboard, TCP sockets, etc. Not fully trusting Shumway code with Firefox chrome rights, we instantiate a Shumway SWF player in the sandbox with privileges that are just enough to perform parsing, interpreting and display a SWF content.
+
+_NOTE:_ Currently, the extension code is integrated with the Firefox code base without overhead of initialization needed for a Firefox extension. So when we are talking about the extension, we will be talking about the integrated code as well.
 
 ## Application Sandbox
 
@@ -36,15 +48,28 @@ To provide viable solution that plays wide variety of SWF files, we identify the
 
 The functions above will be implemented with chrome rights (see ShumwayCom and ShumwayChromeActions), but safely exposed with [Xray vision](https://developer.mozilla.org/en-US/docs/Xray_vision) to the gfx and player components.
 
+## Restrictions to the Flash Security Model
 
+Let's add some restrictions to our implementation of the Flash security model. That will help us to allow loading of the external SWF files (in addition to the main one) using the Loader.load method and to allow cross-domain data access:
+
+1. To load files (resources, images or SWFs) permitted only if its URL belong to the same domain or has master policy file at the remote server that lists main SWF file origin
+2. Loading of the SWF external SWF or image using `Loader.load` method is permitted only if `allowDomain`/`allowInsecuredDomain` is called with the domain or wildcard that gives the SWF URL scripting rights before executing the load method
+3. navigateTo is performed only for HTTP and HTTPS URLs
+
+The restrictions 1 and 2 above will ensure that loaded as a child SWF would have some data access and has full rights to use the same features as main SWF. That will also allow us, not just disable the `Loader.load` functionality, while we are working on proving that our AVM1/AVM2 virtual machines are save and security domain policies are enforced.
 
 ## Single Process Deployment
+
+TBD
 
 <img src="https://docs.google.com/drawings/d/1N4zNnAQfbb2mnT3McWom0PVZGWR9L8PlLoFOP_IWGxE/pub?w=939&amp;h=715">
 
 ## Multi-process Deployment
 
+TBD
+
 <img src="https://docs.google.com/drawings/d/10hFFb9LKhY_d654eih2BNwXfG6MgrmXmS8bWMJ6EGhk/pub?w=1106&amp;h=701">
+
 
 
 # Deployment on the Web
@@ -80,6 +105,7 @@ The gfx and player components located on the same domain allowing player perform
 | setExternalCallback | player |  | Sets callback for external interface calls |
 | setSystemResourceCallback | player |  | Sets callback for Shumway libraries loading |
 | setSyncMessageCallback | gfx |  | Sets callback for sync messages from player |
+
 
 # References
 
