@@ -1,1 +1,0 @@
-Understanding-AVM2-Bindings.md
