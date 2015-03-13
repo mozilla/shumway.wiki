@@ -28,7 +28,7 @@ To add further restriction on the player components, we are using iframe's sandb
 
 To provide viable solution that plays wide variety of SWF files, we identify the following requirements that will not be easy to implement if the origin is "resource:" and in the sandbox:
 
-- sync messages to gfx
+- the send sync messages to gfx
 - to access files from remote domains
 - clipboard
 - full screen
@@ -36,6 +36,28 @@ To provide viable solution that plays wide variety of SWF files, we identify the
 
 The functions above will be implemented with chrome rights (see ShumwayCom and ShumwayChromeActions), but safely exposed with [Xray vision](https://developer.mozilla.org/en-US/docs/Xray_vision) to the gfx and player components.
 
+| ShumwayCom method   |  Used in component | ShumwayChromeActions method | Description |
+|:--------------------|:------------------:|:----------------------------|:------------|
+| userInput | gfx | userInput | Notify chrome code about user input |
+| fallback | gfx | fallback | Fallback to Flash Plugin |
+| endActivation | gfx | endActivation | Notify about end of Shumway SWF player initialization |
+| reportIssue | gfx | reportIssue | Opens the report issue page |
+| reportTelemetry | player | reportTelemetry | Reports some telemetry data |
+| enableDebug | gfx | enableDebug | Enables remote debugging |
+| getPluginParams | gfx | getPluginParams | Gets object parameters |
+| getSettings | gfx | getSettings | Gets Shumway settings |
+| setClipboard | player | setClipboard | Sets clipboard |
+| setFullscreen | gfx | setFullscreen | Sets full screen |
+| externalCom | player | externalCom | Sets up and performs external interface operations |
+| loadFile | player | loadFile | Initiate remote file loading (including the original SWF) |
+| loadSystemResource | player | loadSystemResource | Initiate Shumway libraries loading |
+| navigateTo | player | navigateTo | Navigates to different page |
+| setupComBridge | gfx | setupComBridge | Sets up bridge between gfx and player for sync messages |
+| postSyncMessage | player | postSyncMessage | Sends sync message from player to gfx |
+| setLoadFileCallback | player | setLoadFileCallback | Sets callback for remote file data/events |
+| setExternalCallback | player | setExternalCallback | Sets callback for external interface calls |
+| setSystemResourceCallback | player | setSystemResourceCallback | Sets callback for Shumway libraries loading |
+| setSyncMessageCallback | gfx | setSyncMessageCallback | Sets callback for sync messages from player |
 
 
 ## Single Process Deployment
