@@ -36,6 +36,28 @@ To provide viable solution that plays wide variety of SWF files, we identify the
 
 The functions above will be implemented with chrome rights (see ShumwayCom and ShumwayChromeActions), but safely exposed with [Xray vision](https://developer.mozilla.org/en-US/docs/Xray_vision) to the gfx and player components.
 
+
+
+## Single Process Deployment
+
+<img src="https://docs.google.com/drawings/d/1N4zNnAQfbb2mnT3McWom0PVZGWR9L8PlLoFOP_IWGxE/pub?w=939&amp;h=715">
+
+## Multi-process Deployment
+
+<img src="https://docs.google.com/drawings/d/10hFFb9LKhY_d654eih2BNwXfG6MgrmXmS8bWMJ6EGhk/pub?w=1106&amp;h=701">
+
+
+# Deployment on the Web
+
+As a by-product, we are trying to maintain the Shumway SWF player as a web application. It has functionality that is limited by a natural HTML5 sandbox, e.g. loading files is limited to CORS policies and extended functionality (such as setClipboard) is not available.
+
+<img src="https://docs.google.com/drawings/d/1i2vTrtBp2ULPz-0VzdblYmo0MUtU0PBhZqldiWgT5yA/pub?w=762&amp;h=428">
+
+The gfx and player components located on the same domain allowing player perform sync requests/calls to gfx components.
+
+
+# Appendix A. ShumwayCom Methods
+
 | ShumwayCom method   |  Used in component | ShumwayChromeActions method | Description |
 |:--------------------|:------------------:|:----------------------------|:------------|
 | userInput | gfx | userInput | Notify chrome code about user input |
@@ -59,27 +81,9 @@ The functions above will be implemented with chrome rights (see ShumwayCom and S
 | setSystemResourceCallback | player |  | Sets callback for Shumway libraries loading |
 | setSyncMessageCallback | gfx |  | Sets callback for sync messages from player |
 
+# References
 
-## Single Process Deployment
-
-<img src="https://docs.google.com/drawings/d/1N4zNnAQfbb2mnT3McWom0PVZGWR9L8PlLoFOP_IWGxE/pub?w=939&amp;h=715">
-
-## Multi-process Deployment
-
-<img src="https://docs.google.com/drawings/d/10hFFb9LKhY_d654eih2BNwXfG6MgrmXmS8bWMJ6EGhk/pub?w=1106&amp;h=701">
-
-
-# Deployment on the Web
-
-As a by-product, we are trying to maintain the Shumway SWF player as a web application. It has functionality that is limited by a natural HTML5 sandbox, e.g. loading files is limited to CORS policies and extended functionality (such as setClipboard) is not available.
-
-<img src="https://docs.google.com/drawings/d/1i2vTrtBp2ULPz-0VzdblYmo0MUtU0PBhZqldiWgT5yA/pub?w=762&amp;h=428">
-
-The gfx and player components located on the same domain allowing player perform sync requests/calls to gfx components.
-
-# Flash Security Model References
-
-The following material can be useful:
+The Flash Security model references:
 
 1. [Cross-domain policy file specification](http://www.adobe.com/devnet/articles/crossdomain_policy_file_spec.html)
 2. [https://helpx.adobe.com/flash/kb/control-access-scripts-host-web.html](https://helpx.adobe.com/flash/kb/control-access-scripts-host-web.html)
