@@ -43,21 +43,21 @@ The functions above will be implemented with chrome rights (see ShumwayCom and S
 | endActivation | gfx | endActivation | Notify about end of Shumway SWF player initialization |
 | reportIssue | gfx | reportIssue | Opens the report issue page |
 | reportTelemetry | player | reportTelemetry | Reports some telemetry data |
-| enableDebug | gfx | enableDebug | Enables remote debugging |
+| enableDebug | gfx |  | Enables remote debugging |
 | getPluginParams | gfx | getPluginParams | Gets object parameters |
 | getSettings | gfx | getSettings | Gets Shumway settings |
 | setClipboard | player | setClipboard | Sets clipboard |
 | setFullscreen | gfx | setFullscreen | Sets full screen |
 | externalCom | player | externalCom | Sets up and performs external interface operations |
 | loadFile | player | loadFile | Initiate remote file loading (including the original SWF) |
-| loadSystemResource | player | loadSystemResource | Initiate Shumway libraries loading |
+| loadSystemResource | player |  | Initiate Shumway libraries loading |
 | navigateTo | player | navigateTo | Navigates to different page |
-| setupComBridge | gfx | setupComBridge | Sets up bridge between gfx and player for sync messages |
-| postSyncMessage | player | postSyncMessage | Sends sync message from player to gfx |
-| setLoadFileCallback | player | setLoadFileCallback | Sets callback for remote file data/events |
-| setExternalCallback | player | setExternalCallback | Sets callback for external interface calls |
-| setSystemResourceCallback | player | setSystemResourceCallback | Sets callback for Shumway libraries loading |
-| setSyncMessageCallback | gfx | setSyncMessageCallback | Sets callback for sync messages from player |
+| setupComBridge | gfx |  | Sets up bridge between gfx and player for sync messages |
+| postSyncMessage | player |  | Sends sync message from player to gfx |
+| setLoadFileCallback | player |  | Sets callback for remote file data/events |
+| setExternalCallback | player |  | Sets callback for external interface calls |
+| setSystemResourceCallback | player |  | Sets callback for Shumway libraries loading |
+| setSyncMessageCallback | gfx |  | Sets callback for sync messages from player |
 
 
 ## Single Process Deployment
