@@ -58,7 +58,7 @@ The gfx and player components located on the same domain allowing player perform
 
 # Appendix A. ShumwayCom Methods
 
-| ShumwayCom method   |  Used in component | ShumwayChromeActions method | Description |
+| ShumwayCom method   |  Used in | ShumwayChrome­Actions method | Description |
 |:--------------------|:------------------:|:----------------------------|:------------|
 | userInput | gfx | userInput | Notify chrome code about user input |
 | fallback | gfx | fallback | Fallback to Flash Plugin |
