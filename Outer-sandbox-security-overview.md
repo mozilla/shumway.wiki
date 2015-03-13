@@ -42,4 +42,3 @@ The following material can be useful:
 1. [Cross-domain policy file specification](http://www.adobe.com/devnet/articles/crossdomain_policy_file_spec.html)
 1. [https://helpx.adobe.com/flash/kb/control-access-scripts-host-web.html](https://helpx.adobe.com/flash/kb/control-access-scripts-host-web.html)
 1. [flash.system.Security.allowDomain](http://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/system/Security.html#allowDomain%28%29)
-1.
