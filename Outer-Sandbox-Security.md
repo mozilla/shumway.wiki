@@ -102,6 +102,7 @@ The gfx and player components located on the same domain allowing player perform
 | getSettings | gfx | getSettings | Gets Shumway settings |
 | setClipboard | player | setClipboard | Sets clipboard |
 | setFullscreen | gfx | setFullscreen | Sets full screen |
+| getWeakMapKeys | player | getWeakMapKeys | Gets WeakMap keys |
 | externalCom | player | externalCom | Sets up and performs external interface operations |
 | loadFile | player | loadFile | Initiate remote file loading (including the original SWF) |
 | loadSystemResource | player |  | Initiate Shumway libraries loading |
