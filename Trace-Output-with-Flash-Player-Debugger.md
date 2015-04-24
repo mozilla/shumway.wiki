@@ -45,7 +45,7 @@ This page describes where to find the generated log file on various platforms:
 
 **NOTE**: At this point you should be able to fire up the stand-alone FP, load a SWF and read the log file. Give it a try!
 
-On Mac OSX it can be found at "~/Library/Preferences/Macromedia/Flashç Player/Logs/flashlog.txt"
+On Mac OSX it can be found at "~/Library/Preferences/Macromedia/Flash Player/Logs/flashlog.txt"
 
 ## Fine tuning the configuration
 
