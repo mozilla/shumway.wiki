@@ -2,6 +2,12 @@
 
 ATS (automated test suite) contains SWF files from different popular web sites.
 
+Contains (estimated):
+- By AVM versions:
+  * AVM1 - 67152
+  * AVM2 - 23942
+- Ads - 20098
+
 NOTE: No warranty at all. The files can be dangerous, illegal, offensive, and so on. Use it at your own risk.
 
 # Setup ATS
@@ -23,8 +29,8 @@ http://docs.mongodb.org/manual/installation/
 If the monogo service was stopped (e.g. during initial computer start), start it using `grunt exec:start_ats_db`.
 
 There are several commands you can use for testing:
-- `grunt exec:test_swf_all` - executed all tests files 
-- `grunt exec:test_swf_avm2_all` - executed all AVM2 tests files 
+- `grunt exec:test_swf_all` - executes all tests files 
+- `grunt exec:test_swf_avm2_all` - executes all AVM2 tests files 
 
 
 
