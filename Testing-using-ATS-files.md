@@ -6,7 +6,8 @@ Contains (estimated):
 - By AVM versions:
   * AVM1 - 67152
   * AVM2 - 23942
-- Ads - 20098
+- Ads
+  * by [standard sizes](https://github.com/mozilla/shumway/blob/master/test/ats/tasks/ad.js) - 20098
 
 NOTE: No warranty at all. The files can be dangerous, illegal, offensive, and so on. Use it at your own risk.
 
