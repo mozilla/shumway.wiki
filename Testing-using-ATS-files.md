@@ -23,7 +23,7 @@ http://docs.mongodb.org/manual/installation/
 
 ## Copy database
 
-(Start mongo service using `grunt exec:start_ats_db` and ?) copy data using `grunt exec:setup_ats_db`.
+Copy data using `grunt setup_ats_db` -- it will install database database locally.
 
 # Testing
 
