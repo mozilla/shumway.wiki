@@ -23,7 +23,7 @@ http://docs.mongodb.org/manual/installation/
 
 ## Copy database
 
-Copy data using `grunt setup_ats_db` -- it will install database database locally.
+Retrive database and SWF files from the Shumway project developers (?).
 
 # Testing
 
