@@ -114,7 +114,7 @@ Not currently planning to implement this in the near term. Wouldn't be all that 
 
 ### What?
 
-Support for rendering and encoding JPEGXR images.
+Support for rendering and encoding JPEG-XR images.
 
 ### Impact
 
@@ -122,7 +122,7 @@ Little to none, we haven't encountered these in banners.
 
 ### Required Effort
 
-Large to infeasible: only IE supports this format so we'd have to have our own decoder, and I'm not aware of any we could use.
+Large to infeasible: only IE supports this format so we'd have to have our own decoder, and I'm not aware of any we could use. See Firefox [bug 500500 - (JPEG-XR) Add support for JPEG-XR/HD Photo](https://bugzilla.mozilla.org/show_bug.cgi?id=500500).
 
 ### Plans
 
