@@ -22,7 +22,7 @@ Header set Access-Control-Allow-Origin "http://mozilla.github.io"
 Header set Access-Control-Allow-Headers "If-Modified-Since"
 ```
 
-It will be possible to play file at www.areweflashyet.com using mozilla.github.io's inspector: [[http://mozilla.github.io/shumway/examples/inspector/inspector.html?rfile=http%3A//www.areweflashyet.com/shumway/examples/pac/pac3.swf]] (Please notice the ':' character is replaced by '%3A' code)
+It will be possible to play file at www.areweflashyet.com using mozilla.github.io's inspector: [[http://mozilla.github.io/shumway/examples/inspector/inspector.html?rfile=http%3A//www.areweflashyet.com/shumway/examples/pac/pac3.swf]] (Please notice the `:` character is replaced by `%3A` code)
 
 ## Enable System XHR in Firefox
 
