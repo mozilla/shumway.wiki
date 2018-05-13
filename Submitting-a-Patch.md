@@ -1,4 +1,4 @@
-All patches a submitted using [github pull requests](https://help.github.com/articles/using-pull-requests) feature. To do that you have to have the [fork](https://help.github.com/articles/fork-a-repo) of the Shumway project.
+All patches are submitted using [github pull requests](https://help.github.com/articles/using-pull-requests) feature. To do that you have to have the [fork](https://help.github.com/articles/fork-a-repo) of the Shumway project.
 
 ## Preparing git clone
 
